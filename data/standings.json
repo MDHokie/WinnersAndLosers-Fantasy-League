@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-11-29T00:37:29.298090+00:00",
+  "updated_at": "2026-11-29T08:45:13.463383+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 5,
@@ -209,7 +209,7 @@
     },
     "CFB|Sacramento State Hornets": {
       "wins": 2,
-      "losses": 9,
+      "losses": 10,
       "ties": 0
     },
     "CFB|Eastern Michigan Eagles": {
@@ -218,7 +218,7 @@
       "ties": 0
     },
     "CFB|Hawai'i Rainbow Warriors": {
-      "wins": 3,
+      "wins": 4,
       "losses": 8,
       "ties": 0
     },
@@ -243,7 +243,7 @@
       "ties": 0
     },
     "CFB|UNLV Rebels": {
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0
     },
@@ -264,7 +264,7 @@
     },
     "CFB|Missouri Tigers": {
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     },
     "CFB|Massachusetts Minutemen": {
@@ -274,7 +274,7 @@
     },
     "CFB|Rutgers Scarlet Knights": {
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     "CFB|Bethune-Cookman Wildcats": {
@@ -368,13 +368,13 @@
       "ties": 0
     },
     "CFB|Oklahoma Sooners": {
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0
     },
     "CFB|Fresno State Bulldogs": {
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "CFB|Indiana State Sycamores": {
@@ -384,7 +384,7 @@
     },
     "CFB|Purdue Boilermakers": {
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     "CFB|North Carolina A&T Aggies": {
@@ -404,7 +404,7 @@
     },
     "CFB|Kansas Jayhawks": {
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "CFB|Toledo Rockets": {
@@ -413,7 +413,7 @@
       "ties": 0
     },
     "CFB|Michigan State Spartans": {
-      "wins": 3,
+      "wins": 4,
       "losses": 8,
       "ties": 0
     },
@@ -428,13 +428,13 @@
       "ties": 0
     },
     "CFB|Boise State Broncos": {
-      "wins": 9,
+      "wins": 10,
       "losses": 2,
       "ties": 0
     },
     "CFB|Oregon Ducks": {
       "wins": 8,
-      "losses": 3,
+      "losses": 4,
       "ties": 0
     },
     "CFB|Tennessee State Tigers": {
@@ -449,7 +449,7 @@
     },
     "CFB|Texas State Bobcats": {
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     },
     "CFB|Texas Longhorns": {
@@ -463,7 +463,7 @@
       "ties": 0
     },
     "CFB|Indiana Hoosiers": {
-      "wins": 9,
+      "wins": 10,
       "losses": 2,
       "ties": 0
     },
@@ -504,7 +504,7 @@
     },
     "CFB|Alabama Crimson Tide": {
       "wins": 9,
-      "losses": 2,
+      "losses": 3,
       "ties": 0
     },
     "CFB|Utah Tech Trailblazers": {
@@ -543,7 +543,7 @@
       "ties": 0
     },
     "CFB|Tennessee Volunteers": {
-      "wins": 9,
+      "wins": 10,
       "losses": 2,
       "ties": 0
     },
@@ -558,12 +558,12 @@
       "ties": 0
     },
     "CFB|Oregon State Beavers": {
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0
     },
     "CFB|Houston Cougars": {
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0
     },
@@ -644,7 +644,7 @@
     },
     "CFB|Pittsburgh Panthers": {
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "CFB|Kent State Golden Flashes": {
@@ -699,11 +699,11 @@
     },
     "CFB|Baylor Bears": {
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "CFB|Auburn Tigers": {
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0
     },
@@ -773,7 +773,7 @@
       "ties": 0
     },
     "CFB|Oklahoma State Cowboys": {
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0
     },
@@ -809,7 +809,7 @@
     },
     "CFB|Colorado State Rams": {
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     "CFB|Norfolk State Spartans": {
@@ -829,7 +829,7 @@
     },
     "CFB|Vanderbilt Commodores": {
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "CFB|Nicholls Colonels": {
@@ -848,7 +848,7 @@
       "ties": 0
     },
     "CFB|Utah State Aggies": {
-      "wins": 4,
+      "wins": 5,
       "losses": 7,
       "ties": 0
     },
@@ -1003,7 +1003,7 @@
       "ties": 0
     },
     "CFB|Arizona Wildcats": {
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0
     },
@@ -1014,7 +1014,7 @@
     },
     "CFB|San Diego State Aztecs": {
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "CFB|Morgan State Bears": {
@@ -1024,7 +1024,7 @@
     },
     "CFB|Arizona State Sun Devils": {
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "CFB|Central Michigan Chippewas": {
@@ -1048,7 +1048,7 @@
       "ties": 0
     },
     "CFB|California Golden Bears": {
-      "wins": 3,
+      "wins": 4,
       "losses": 8,
       "ties": 0
     },
@@ -1059,7 +1059,7 @@
     },
     "CFB|Nevada Wolf Pack": {
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "CFB|Wisconsin Badgers": {
@@ -1083,12 +1083,12 @@
       "ties": 0
     },
     "CFB|Washington State Cougars": {
-      "wins": 2,
+      "wins": 3,
       "losses": 9,
       "ties": 0
     },
     "CFB|Washington Huskies": {
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0
     },
@@ -3653,71 +3653,6 @@
       "inProgress": false
     },
     {
-      "id": "401873079",
-      "sport": "NFL",
-      "away": "Green Bay Packers",
-      "home": "Los Angeles Rams",
-      "awayScore": 13,
-      "homeScore": 26,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-11-26T01:00Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
-      "id": "401873081",
-      "sport": "NFL",
-      "away": "Chicago Bears",
-      "home": "Detroit Lions",
-      "awayScore": 39,
-      "homeScore": 35,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-11-26T18:00Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
-      "id": "401873080",
-      "sport": "NFL",
-      "away": "Philadelphia Eagles",
-      "home": "Dallas Cowboys",
-      "awayScore": 39,
-      "homeScore": 38,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-11-26T21:30Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
-      "id": "401873082",
-      "sport": "NFL",
-      "away": "Kansas City Chiefs",
-      "home": "Buffalo Bills",
-      "awayScore": 10,
-      "homeScore": 13,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-11-27T01:20Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
-      "id": "401873083",
-      "sport": "NFL",
-      "away": "Denver Broncos",
-      "home": "Pittsburgh Steelers",
-      "awayScore": 5,
-      "homeScore": 27,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-11-27T20:00Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
       "id": "401873087",
       "sport": "NFL",
       "away": "New Orleans Saints",
@@ -3845,6 +3780,71 @@
       "statusText": "11/29 - 8:20 PM EST",
       "date": "2026-11-30T01:20Z",
       "completed": false,
+      "inProgress": false
+    },
+    {
+      "id": "401873079",
+      "sport": "NFL",
+      "away": "Green Bay Packers",
+      "home": "Los Angeles Rams",
+      "awayScore": 13,
+      "homeScore": 26,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-26T01:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873081",
+      "sport": "NFL",
+      "away": "Chicago Bears",
+      "home": "Detroit Lions",
+      "awayScore": 39,
+      "homeScore": 35,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-26T18:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873080",
+      "sport": "NFL",
+      "away": "Philadelphia Eagles",
+      "home": "Dallas Cowboys",
+      "awayScore": 39,
+      "homeScore": 38,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-26T21:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873082",
+      "sport": "NFL",
+      "away": "Kansas City Chiefs",
+      "home": "Buffalo Bills",
+      "awayScore": 10,
+      "homeScore": 13,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-27T01:20Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873083",
+      "sport": "NFL",
+      "away": "Denver Broncos",
+      "home": "Pittsburgh Steelers",
+      "awayScore": 5,
+      "homeScore": 27,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-27T20:00Z",
+      "completed": true,
       "inProgress": false
     },
     {
@@ -15964,97 +15964,6 @@
       "inProgress": false
     },
     {
-      "id": "401856763",
-      "sport": "CFB",
-      "away": "Oklahoma Sooners",
-      "home": "Missouri Tigers",
-      "awayScore": 34,
-      "homeScore": 31,
-      "state": "in",
-      "statusText": "0:56 - 4th",
-      "date": "2026-11-28T21:15Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401858542",
-      "sport": "CFB",
-      "away": "Michigan State Spartans",
-      "home": "Rutgers Scarlet Knights",
-      "awayScore": 25,
-      "homeScore": 21,
-      "state": "in",
-      "statusText": "End of 4th",
-      "date": "2026-11-28T21:15Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401860926",
-      "sport": "CFB",
-      "away": "Boise State Broncos",
-      "home": "Colorado State Rams",
-      "awayScore": 28,
-      "homeScore": 21,
-      "state": "in",
-      "statusText": "0:15 - 2nd",
-      "date": "2026-11-28T23:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401856877",
-      "sport": "CFB",
-      "away": "Kansas Jayhawks",
-      "home": "Oklahoma State Cowboys",
-      "awayScore": 21,
-      "homeScore": 14,
-      "state": "in",
-      "statusText": "6:52 - 2nd",
-      "date": "2026-11-28T23:15Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401860929",
-      "sport": "CFB",
-      "away": "San Diego State Aztecs",
-      "home": "Washington State Cougars",
-      "awayScore": 7,
-      "homeScore": 7,
-      "state": "in",
-      "statusText": "11:11 - 2nd",
-      "date": "2026-11-28T23:30Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401856765",
-      "sport": "CFB",
-      "away": "Tennessee Volunteers",
-      "home": "Vanderbilt Commodores",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "in",
-      "statusText": "3:09 - 1st",
-      "date": "2026-11-29T00:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401858538",
-      "sport": "CFB",
-      "away": "Purdue Boilermakers",
-      "home": "Indiana Hoosiers",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "in",
-      "statusText": "3:41 - 1st",
-      "date": "2026-11-29T00:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
       "id": "401856760",
       "sport": "CFB",
       "away": "Georgia Tech Yellow Jackets",
@@ -16077,6 +15986,32 @@
       "state": "post",
       "statusText": "Final",
       "date": "2026-11-28T17:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401856765",
+      "sport": "CFB",
+      "away": "Tennessee Volunteers",
+      "home": "Vanderbilt Commodores",
+      "awayScore": 26,
+      "homeScore": 12,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-29T00:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401856757",
+      "sport": "CFB",
+      "away": "Auburn Tigers",
+      "home": "Alabama Crimson Tide",
+      "awayScore": 30,
+      "homeScore": 23,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-29T00:30Z",
       "completed": true,
       "inProgress": false
     },
@@ -16129,6 +16064,71 @@
       "state": "post",
       "statusText": "Final",
       "date": "2026-11-28T20:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401858541",
+      "sport": "CFB",
+      "away": "Washington Huskies",
+      "home": "Oregon Ducks",
+      "awayScore": 33,
+      "homeScore": 27,
+      "state": "post",
+      "statusText": "Final/2OT",
+      "date": "2026-11-29T00:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401858538",
+      "sport": "CFB",
+      "away": "Purdue Boilermakers",
+      "home": "Indiana Hoosiers",
+      "awayScore": 14,
+      "homeScore": 41,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-29T00:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401856873",
+      "sport": "CFB",
+      "away": "Arizona State Sun Devils",
+      "home": "Arizona Wildcats",
+      "awayScore": 21,
+      "homeScore": 42,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-29T02:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401856763",
+      "sport": "CFB",
+      "away": "Oklahoma Sooners",
+      "home": "Missouri Tigers",
+      "awayScore": 34,
+      "homeScore": 31,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T21:15Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401856874",
+      "sport": "CFB",
+      "away": "Baylor Bears",
+      "home": "Houston Cougars",
+      "awayScore": 27,
+      "homeScore": 30,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-29T02:30Z",
       "completed": true,
       "inProgress": false
     },
@@ -16536,29 +16536,55 @@
       "inProgress": false
     },
     {
-      "id": "401856757",
+      "id": "401858542",
       "sport": "CFB",
-      "away": "Auburn Tigers",
-      "home": "Alabama Crimson Tide",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 7:30 PM EST",
-      "date": "2026-11-29T00:30Z",
-      "completed": false,
+      "away": "Michigan State Spartans",
+      "home": "Rutgers Scarlet Knights",
+      "awayScore": 25,
+      "homeScore": 21,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T21:15Z",
+      "completed": true,
       "inProgress": false
     },
     {
-      "id": "401858541",
+      "id": "401860926",
       "sport": "CFB",
-      "away": "Washington Huskies",
-      "home": "Oregon Ducks",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 7:30 PM EST",
-      "date": "2026-11-29T00:30Z",
-      "completed": false,
+      "away": "Boise State Broncos",
+      "home": "Colorado State Rams",
+      "awayScore": 49,
+      "homeScore": 28,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T23:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401856877",
+      "sport": "CFB",
+      "away": "Kansas Jayhawks",
+      "home": "Oklahoma State Cowboys",
+      "awayScore": 47,
+      "homeScore": 49,
+      "state": "post",
+      "statusText": "Final/2OT",
+      "date": "2026-11-28T23:15Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401860929",
+      "sport": "CFB",
+      "away": "San Diego State Aztecs",
+      "home": "Washington State Cougars",
+      "awayScore": 14,
+      "homeScore": 20,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T23:30Z",
+      "completed": true,
       "inProgress": false
     },
     {
@@ -16566,25 +16592,12 @@
       "sport": "CFB",
       "away": "Pittsburgh Panthers",
       "home": "California Golden Bears",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "in",
-      "statusText": "14:15 - 1st",
+      "awayScore": 17,
+      "homeScore": 41,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-11-29T00:30Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401856873",
-      "sport": "CFB",
-      "away": "Arizona State Sun Devils",
-      "home": "Arizona Wildcats",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 9:00 PM EST",
-      "date": "2026-11-29T02:00Z",
-      "completed": false,
+      "completed": true,
       "inProgress": false
     },
     {
@@ -16592,25 +16605,12 @@
       "sport": "CFB",
       "away": "Nevada Wolf Pack",
       "home": "UNLV Rebels",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 9:00 PM EST",
+      "awayScore": 14,
+      "homeScore": 34,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-11-29T02:00Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401856874",
-      "sport": "CFB",
-      "away": "Baylor Bears",
-      "home": "Houston Cougars",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 9:30 PM EST",
-      "date": "2026-11-29T02:30Z",
-      "completed": false,
+      "completed": true,
       "inProgress": false
     },
     {
@@ -16618,12 +16618,12 @@
       "sport": "CFB",
       "away": "Texas State Bobcats",
       "home": "Utah State Aggies",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 9:30 PM EST",
+      "awayScore": 31,
+      "homeScore": 37,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-11-29T02:30Z",
-      "completed": false,
+      "completed": true,
       "inProgress": false
     },
     {
@@ -16631,12 +16631,12 @@
       "sport": "CFB",
       "away": "Oregon State Beavers",
       "home": "Fresno State Bulldogs",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 10:00 PM EST",
+      "awayScore": 38,
+      "homeScore": 10,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-11-29T03:00Z",
-      "completed": false,
+      "completed": true,
       "inProgress": false
     },
     {
@@ -16644,12 +16644,12 @@
       "sport": "CFB",
       "away": "Sacramento State Hornets",
       "home": "Hawai'i Rainbow Warriors",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 11:00 PM EST",
+      "awayScore": 13,
+      "homeScore": 16,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-11-29T04:00Z",
-      "completed": false,
+      "completed": true,
       "inProgress": false
     },
     {
@@ -16757,10 +16757,10 @@
       "inProgress": false
     },
     {
-      "id": "401869532",
+      "id": "401869534",
       "sport": "CFB",
-      "away": "North Texas Mean Green",
-      "home": "UTSA Roadrunners",
+      "away": "Indiana Hoosiers",
+      "home": "UCLA Bruins",
       "awayScore": 0,
       "homeScore": 0,
       "state": "pre",
@@ -16770,10 +16770,10 @@
       "inProgress": false
     },
     {
-      "id": "401869534",
+      "id": "401869532",
       "sport": "CFB",
-      "away": "TBD",
-      "home": "TBD",
+      "away": "North Texas Mean Green",
+      "home": "UTSA Roadrunners",
       "awayScore": 0,
       "homeScore": 0,
       "state": "pre",
