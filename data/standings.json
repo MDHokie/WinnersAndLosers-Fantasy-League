@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-11-29T08:45:13.463383+00:00",
+  "updated_at": "2026-11-29T17:49:35.574866+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 5,
@@ -16660,8 +16660,8 @@
       "awayScore": 0,
       "homeScore": 0,
       "state": "pre",
-      "statusText": "12/4 - 7:00 PM EST",
-      "date": "2026-12-05T00:00Z",
+      "statusText": "12/4 - 6:00 PM EST",
+      "date": "2026-12-04T23:00Z",
       "completed": false,
       "inProgress": false
     },
@@ -16707,7 +16707,7 @@
     {
       "id": "401874049",
       "sport": "CFB",
-      "away": "TBD",
+      "away": "North Dakota State Bison",
       "home": "New Mexico Lobos",
       "awayScore": 0,
       "homeScore": 0,
