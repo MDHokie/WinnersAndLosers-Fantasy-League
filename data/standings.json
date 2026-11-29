@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-11-28T18:56:35.976359+00:00",
+  "updated_at": "2026-11-29T00:37:29.298090+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 5,
@@ -173,12 +173,12 @@
       "ties": 0
     },
     "CFB|USC Trojans": {
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0
     },
     "CFB|North Carolina Tar Heels": {
-      "wins": 5,
+      "wins": 6,
       "losses": 6,
       "ties": 0
     },
@@ -189,16 +189,16 @@
     },
     "CFB|NC State Wolfpack": {
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "CFB|Virginia Cavaliers": {
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0
     },
     "CFB|Jacksonville State Gamecocks": {
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0
     },
@@ -223,13 +223,13 @@
       "ties": 0
     },
     "CFB|Stanford Cardinal": {
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0
     },
     "CFB|New Mexico State Aggies": {
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     "CFB|Florida State Seminoles": {
@@ -268,7 +268,7 @@
       "ties": 0
     },
     "CFB|Massachusetts Minutemen": {
-      "wins": 5,
+      "wins": 6,
       "losses": 6,
       "ties": 0
     },
@@ -284,7 +284,7 @@
     },
     "CFB|UCF Knights": {
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "CFB|Akron Zips": {
@@ -293,7 +293,7 @@
       "ties": 0
     },
     "CFB|Wake Forest Demon Deacons": {
-      "wins": 10,
+      "wins": 11,
       "losses": 1,
       "ties": 0
     },
@@ -304,7 +304,7 @@
     },
     "CFB|Delaware Blue Hens": {
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "CFB|West Georgia Wolves": {
@@ -313,7 +313,7 @@
       "ties": 0
     },
     "CFB|Kennesaw State Owls": {
-      "wins": 5,
+      "wins": 6,
       "losses": 6,
       "ties": 0
     },
@@ -328,13 +328,13 @@
       "ties": 0
     },
     "CFB|Colorado Buffaloes": {
-      "wins": 4,
+      "wins": 5,
       "losses": 7,
       "ties": 0
     },
     "CFB|Georgia Tech Yellow Jackets": {
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     "CFB|Eastern Illinois Panthers": {
@@ -349,22 +349,22 @@
     },
     "CFB|UAB Blazers": {
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "CFB|Illinois Fighting Illini": {
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "CFB|Miami Hurricanes": {
-      "wins": 10,
+      "wins": 11,
       "losses": 1,
       "ties": 0
     },
     "CFB|UTEP Miners": {
       "wins": 1,
-      "losses": 10,
+      "losses": 11,
       "ties": 0
     },
     "CFB|Oklahoma Sooners": {
@@ -394,7 +394,7 @@
     },
     "CFB|Georgia State Panthers": {
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "CFB|Long Island University Sharks": {
@@ -419,11 +419,11 @@
     },
     "CFB|Ball State Cardinals": {
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     "CFB|Ohio State Buckeyes": {
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0
     },
@@ -443,7 +443,7 @@
       "ties": 0
     },
     "CFB|Georgia Bulldogs": {
-      "wins": 10,
+      "wins": 11,
       "losses": 1,
       "ties": 0
     },
@@ -458,7 +458,7 @@
       "ties": 0
     },
     "CFB|North Texas Mean Green": {
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0
     },
@@ -469,7 +469,7 @@
     },
     "CFB|Missouri State Bears": {
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "CFB|Texas A&M Aggies": {
@@ -478,12 +478,12 @@
       "ties": 0
     },
     "CFB|Clemson Tigers": {
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0
     },
     "CFB|LSU Tigers": {
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0
     },
@@ -499,7 +499,7 @@
     },
     "CFB|East Carolina Pirates": {
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     },
     "CFB|Alabama Crimson Tide": {
@@ -513,7 +513,7 @@
       "ties": 0
     },
     "CFB|BYU Cougars": {
-      "wins": 9,
+      "wins": 10,
       "losses": 2,
       "ties": 0
     },
@@ -524,16 +524,16 @@
     },
     "CFB|Michigan Wolverines": {
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "CFB|Marshall Thundering Herd": {
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0
     },
     "CFB|Penn State Nittany Lions": {
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0
     },
@@ -548,7 +548,7 @@
       "ties": 0
     },
     "CFB|Northern Illinois Huskies": {
-      "wins": 0,
+      "wins": 1,
       "losses": 11,
       "ties": 0
     },
@@ -569,7 +569,7 @@
     },
     "CFB|Coastal Carolina Chanticleers": {
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "CFB|West Virginia Mountaineers": {
@@ -584,7 +584,7 @@
     },
     "CFB|Syracuse Orange": {
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "CFB|Ohio Bobcats": {
@@ -603,7 +603,7 @@
       "ties": 0
     },
     "CFB|UConn Huskies": {
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0
     },
@@ -613,7 +613,7 @@
       "ties": 0
     },
     "CFB|Army Black Knights": {
-      "wins": 5,
+      "wins": 6,
       "losses": 5,
       "ties": 0
     },
@@ -624,16 +624,16 @@
     },
     "CFB|Bowling Green Falcons": {
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     "CFB|Liberty Flames": {
-      "wins": 10,
+      "wins": 11,
       "losses": 1,
       "ties": 0
     },
     "CFB|James Madison Dukes": {
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0
     },
@@ -654,7 +654,7 @@
     },
     "CFB|South Carolina Gamecocks": {
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "CFB|Youngstown State Penguins": {
@@ -663,7 +663,7 @@
       "ties": 0
     },
     "CFB|Kentucky Wildcats": {
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0
     },
@@ -673,7 +673,7 @@
       "ties": 0
     },
     "CFB|Iowa State Cyclones": {
-      "wins": 5,
+      "wins": 6,
       "losses": 6,
       "ties": 0
     },
@@ -709,22 +709,22 @@
     },
     "CFB|Boston College Eagles": {
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "CFB|Cincinnati Bearcats": {
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "CFB|Tulane Green Wave": {
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "CFB|Duke Blue Devils": {
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     },
     "CFB|The Citadel Bulldogs": {
@@ -734,7 +734,7 @@
     },
     "CFB|Charlotte 49ers": {
       "wins": 1,
-      "losses": 10,
+      "losses": 11,
       "ties": 0
     },
     "CFB|Towson Tigers": {
@@ -743,7 +743,7 @@
       "ties": 0
     },
     "CFB|Navy Midshipmen": {
-      "wins": 4,
+      "wins": 5,
       "losses": 6,
       "ties": 0
     },
@@ -789,7 +789,7 @@
     },
     "CFB|Arkansas Razorbacks": {
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "CFB|Alcorn State Braves": {
@@ -798,13 +798,13 @@
       "ties": 0
     },
     "CFB|Southern Miss Golden Eagles": {
-      "wins": 3,
+      "wins": 4,
       "losses": 8,
       "ties": 0
     },
     "CFB|Wyoming Cowboys": {
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     },
     "CFB|Colorado State Rams": {
@@ -819,7 +819,7 @@
     },
     "CFB|Old Dominion Monarchs": {
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     "CFB|Austin Peay Governors": {
@@ -839,7 +839,7 @@
     },
     "CFB|Kansas State Wildcats": {
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "CFB|Idaho State Bengals": {
@@ -853,7 +853,7 @@
       "ties": 0
     },
     "CFB|Arkansas State Red Wolves": {
-      "wins": 4,
+      "wins": 5,
       "losses": 7,
       "ties": 0
     },
@@ -864,16 +864,16 @@
     },
     "CFB|Rice Owls": {
       "wins": 2,
-      "losses": 9,
+      "losses": 10,
       "ties": 0
     },
     "CFB|Florida International Panthers": {
-      "wins": 4,
+      "wins": 5,
       "losses": 7,
       "ties": 0
     },
     "CFB|South Florida Bulls": {
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0
     },
@@ -888,7 +888,7 @@
       "ties": 0
     },
     "CFB|Georgia Southern Eagles": {
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0
     },
@@ -904,17 +904,17 @@
     },
     "CFB|Sam Houston Bearkats": {
       "wins": 1,
-      "losses": 10,
+      "losses": 11,
       "ties": 0
     },
     "CFB|Troy Trojans": {
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "CFB|UL Monroe Warhawks": {
       "wins": 2,
-      "losses": 9,
+      "losses": 10,
       "ties": 0
     },
     "CFB|Mississippi State Bulldogs": {
@@ -929,7 +929,7 @@
     },
     "CFB|Virginia Tech Hokies": {
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "CFB|Northwestern State Demons": {
@@ -939,11 +939,11 @@
     },
     "CFB|Louisiana Tech Bulldogs": {
       "wins": 9,
-      "losses": 2,
+      "losses": 3,
       "ties": 0
     },
     "CFB|Florida Atlantic Owls": {
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0
     },
@@ -958,7 +958,7 @@
       "ties": 0
     },
     "CFB|Middle Tennessee Blue Raiders": {
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0
     },
@@ -969,7 +969,7 @@
     },
     "CFB|Maryland Terrapins": {
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "CFB|South Dakota State Jackrabbits": {
@@ -978,7 +978,7 @@
       "ties": 0
     },
     "CFB|Northwestern Wildcats": {
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0
     },
@@ -988,7 +988,7 @@
       "ties": 0
     },
     "CFB|Louisiana Ragin' Cajuns": {
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0
     },
@@ -1028,7 +1028,7 @@
       "ties": 0
     },
     "CFB|Central Michigan Chippewas": {
-      "wins": 5,
+      "wins": 6,
       "losses": 6,
       "ties": 0
     },
@@ -1044,7 +1044,7 @@
     },
     "CFB|UCLA Bruins": {
       "wins": 10,
-      "losses": 1,
+      "losses": 2,
       "ties": 0
     },
     "CFB|California Golden Bears": {
@@ -1054,7 +1054,7 @@
     },
     "CFB|Western Kentucky Hilltoppers": {
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "CFB|Nevada Wolf Pack": {
@@ -1068,13 +1068,13 @@
       "ties": 0
     },
     "CFB|Notre Dame Fighting Irish": {
-      "wins": 10,
+      "wins": 11,
       "losses": 1,
       "ties": 0
     },
     "CFB|Louisville Cardinals": {
       "wins": 8,
-      "losses": 3,
+      "losses": 4,
       "ties": 0
     },
     "CFB|Ole Miss Rebels": {
@@ -1094,7 +1094,7 @@
     },
     "CFB|SMU Mustangs": {
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     },
     "CFB|Florida A&M Rattlers": {
@@ -1355,11 +1355,6 @@
     "CFB|Tennessee Tech Golden Eagles": {
       "wins": 0,
       "losses": 1,
-      "ties": 0
-    },
-    "CFB|Louisiana Tech": {
-      "wins": 0,
-      "losses": 0,
       "ties": 0
     },
     "CFB|TBD": {
@@ -15969,550 +15964,69 @@
       "inProgress": false
     },
     {
-      "id": "401858314",
-      "sport": "CFB",
-      "away": "Notre Dame Fighting Irish",
-      "home": "Syracuse Orange",
-      "awayScore": 35,
-      "homeScore": 10,
-      "state": "in",
-      "statusText": "Halftime",
-      "date": "2026-11-28T17:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401858311",
-      "sport": "CFB",
-      "away": "Boston College Eagles",
-      "home": "Miami Hurricanes",
-      "awayScore": 3,
-      "homeScore": 28,
-      "state": "in",
-      "statusText": "Halftime",
-      "date": "2026-11-28T17:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401856761",
-      "sport": "CFB",
-      "away": "Louisville Cardinals",
-      "home": "Kentucky Wildcats",
-      "awayScore": 10,
-      "homeScore": 14,
-      "state": "in",
-      "statusText": "12:36 - 3rd",
-      "date": "2026-11-28T17:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401858540",
-      "sport": "CFB",
-      "away": "Michigan Wolverines",
-      "home": "Ohio State Buckeyes",
-      "awayScore": 0,
-      "homeScore": 21,
-      "state": "in",
-      "statusText": "Halftime",
-      "date": "2026-11-28T17:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401858313",
-      "sport": "CFB",
-      "away": "NC State Wolfpack",
-      "home": "North Carolina Tar Heels",
-      "awayScore": 6,
-      "homeScore": 21,
-      "state": "in",
-      "statusText": "12:53 - 3rd",
-      "date": "2026-11-28T17:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401861969",
-      "sport": "CFB",
-      "away": "UConn Huskies",
-      "home": "Wyoming Cowboys",
-      "awayScore": 10,
-      "homeScore": 10,
-      "state": "in",
-      "statusText": "9:29 - 3rd",
-      "date": "2026-11-28T17:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401862842",
-      "sport": "CFB",
-      "away": "Navy Midshipmen",
-      "home": "Charlotte 49ers",
-      "awayScore": 14,
-      "homeScore": 17,
-      "state": "in",
-      "statusText": "8:27 - 3rd",
-      "date": "2026-11-28T17:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401866474",
-      "sport": "CFB",
-      "away": "Central Michigan Chippewas",
-      "home": "Ball State Cardinals",
-      "awayScore": 9,
-      "homeScore": 10,
-      "state": "in",
-      "statusText": "13:56 - 3rd",
-      "date": "2026-11-28T17:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401869954",
-      "sport": "CFB",
-      "away": "Louisiana Tech Bulldogs",
-      "home": "Georgia Southern Eagles",
-      "awayScore": 3,
-      "homeScore": 24,
-      "state": "in",
-      "statusText": "Halftime",
-      "date": "2026-11-28T17:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401858537",
-      "sport": "CFB",
-      "away": "Illinois Fighting Illini",
-      "home": "Northwestern Wildcats",
-      "awayScore": 3,
-      "homeScore": 10,
-      "state": "in",
-      "statusText": "Halftime",
-      "date": "2026-11-28T17:30Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401856758",
-      "sport": "CFB",
-      "away": "LSU Tigers",
-      "home": "Arkansas Razorbacks",
-      "awayScore": 10,
-      "homeScore": 0,
-      "state": "in",
-      "statusText": "5:37 - 2nd",
-      "date": "2026-11-28T17:45Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401862837",
-      "sport": "CFB",
-      "away": "Florida Atlantic Owls",
-      "home": "East Carolina Pirates",
-      "awayScore": 14,
-      "homeScore": 7,
-      "state": "in",
-      "statusText": "14:11 - 2nd",
-      "date": "2026-11-28T18:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401870804",
-      "sport": "CFB",
-      "away": "Kennesaw State Owls",
-      "home": "Western Kentucky Hilltoppers",
-      "awayScore": 10,
-      "homeScore": 7,
-      "state": "in",
-      "statusText": "12:13 - 2nd",
-      "date": "2026-11-28T18:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401871102",
-      "sport": "CFB",
-      "away": "Marshall Thundering Herd",
-      "home": "UL Monroe Warhawks",
-      "awayScore": 3,
-      "homeScore": 3,
-      "state": "in",
-      "statusText": "9:46 - 2nd",
-      "date": "2026-11-28T18:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401871103",
-      "sport": "CFB",
-      "away": "Southern Miss Golden Eagles",
-      "home": "Old Dominion Monarchs",
-      "awayScore": 7,
-      "homeScore": 7,
-      "state": "in",
-      "statusText": "9:07 - 2nd",
-      "date": "2026-11-28T18:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401856875",
-      "sport": "CFB",
-      "away": "UCF Knights",
-      "home": "Colorado Buffaloes",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 2:00 PM EST",
-      "date": "2026-11-28T19:00Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401856878",
-      "sport": "CFB",
-      "away": "Kansas State Wildcats",
-      "home": "Iowa State Cyclones",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 2:00 PM EST",
-      "date": "2026-11-28T19:00Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401862841",
-      "sport": "CFB",
-      "away": "Army Black Knights",
-      "home": "Rice Owls",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 2:00 PM EST",
-      "date": "2026-11-28T19:00Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401869947",
-      "sport": "CFB",
-      "away": "Coastal Carolina Chanticleers",
-      "home": "James Madison Dukes",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 2:00 PM EST",
-      "date": "2026-11-28T19:00Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401869959",
-      "sport": "CFB",
-      "away": "Louisiana Ragin' Cajuns",
-      "home": "Georgia State Panthers",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 2:00 PM EST",
-      "date": "2026-11-28T19:00Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401871063",
-      "sport": "CFB",
-      "away": "Liberty Flames",
-      "home": "Missouri State Bears",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 2:00 PM EST",
-      "date": "2026-11-28T19:00Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401871082",
-      "sport": "CFB",
-      "away": "Sam Houston Bearkats",
-      "home": "Florida International Panthers",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 2:00 PM EST",
-      "date": "2026-11-28T19:00Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401871083",
-      "sport": "CFB",
-      "away": "New Mexico State Aggies",
-      "home": "Middle Tennessee Blue Raiders",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 2:00 PM EST",
-      "date": "2026-11-28T19:00Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401856764",
-      "sport": "CFB",
-      "away": "South Carolina Gamecocks",
-      "home": "Clemson Tigers",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 3:00 PM EST",
-      "date": "2026-11-28T20:00Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401858317",
-      "sport": "CFB",
-      "away": "Virginia Cavaliers",
-      "home": "Virginia Tech Hokies",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 3:00 PM EST",
-      "date": "2026-11-28T20:00Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401869939",
-      "sport": "CFB",
-      "away": "Troy Trojans",
-      "home": "Arkansas State Red Wolves",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 3:00 PM EST",
-      "date": "2026-11-28T20:00Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401856760",
-      "sport": "CFB",
-      "away": "Georgia Tech Yellow Jackets",
-      "home": "Georgia Bulldogs",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 3:30 PM EST",
-      "date": "2026-11-28T20:30Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401858312",
-      "sport": "CFB",
-      "away": "Duke Blue Devils",
-      "home": "Wake Forest Demon Deacons",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 3:30 PM EST",
-      "date": "2026-11-28T20:30Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401858543",
-      "sport": "CFB",
-      "away": "USC Trojans",
-      "home": "UCLA Bruins",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 3:30 PM EST",
-      "date": "2026-11-28T20:30Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401856876",
-      "sport": "CFB",
-      "away": "Cincinnati Bearcats",
-      "home": "BYU Cougars",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 3:30 PM EST",
-      "date": "2026-11-28T20:30Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401858316",
-      "sport": "CFB",
-      "away": "SMU Mustangs",
-      "home": "Stanford Cardinal",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 3:30 PM EST",
-      "date": "2026-11-28T20:30Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401858539",
-      "sport": "CFB",
-      "away": "Penn State Nittany Lions",
-      "home": "Maryland Terrapins",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 3:30 PM EST",
-      "date": "2026-11-28T20:30Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401862839",
-      "sport": "CFB",
-      "away": "Tulane Green Wave",
-      "home": "South Florida Bulls",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 3:30 PM EST",
-      "date": "2026-11-28T20:30Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401864550",
-      "sport": "CFB",
-      "away": "UTEP Miners",
-      "home": "Northern Illinois Huskies",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 3:30 PM EST",
-      "date": "2026-11-28T20:30Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401866475",
-      "sport": "CFB",
-      "away": "Massachusetts Minutemen",
-      "home": "Bowling Green Falcons",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 3:30 PM EST",
-      "date": "2026-11-28T20:30Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401871062",
-      "sport": "CFB",
-      "away": "Jacksonville State Gamecocks",
-      "home": "Delaware Blue Hens",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 3:30 PM EST",
-      "date": "2026-11-28T20:30Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401862843",
-      "sport": "CFB",
-      "away": "UAB Blazers",
-      "home": "North Texas Mean Green",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 4:00 PM EST",
-      "date": "2026-11-28T21:00Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
       "id": "401856763",
       "sport": "CFB",
       "away": "Oklahoma Sooners",
       "home": "Missouri Tigers",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 4:15 PM EST",
+      "awayScore": 34,
+      "homeScore": 31,
+      "state": "in",
+      "statusText": "0:56 - 4th",
       "date": "2026-11-28T21:15Z",
       "completed": false,
-      "inProgress": false
+      "inProgress": true
     },
     {
       "id": "401858542",
       "sport": "CFB",
       "away": "Michigan State Spartans",
       "home": "Rutgers Scarlet Knights",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 4:15 PM EST",
+      "awayScore": 25,
+      "homeScore": 21,
+      "state": "in",
+      "statusText": "End of 4th",
       "date": "2026-11-28T21:15Z",
       "completed": false,
-      "inProgress": false
+      "inProgress": true
     },
     {
       "id": "401860926",
       "sport": "CFB",
       "away": "Boise State Broncos",
       "home": "Colorado State Rams",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 6:00 PM EST",
+      "awayScore": 28,
+      "homeScore": 21,
+      "state": "in",
+      "statusText": "0:15 - 2nd",
       "date": "2026-11-28T23:00Z",
       "completed": false,
-      "inProgress": false
+      "inProgress": true
     },
     {
       "id": "401856877",
       "sport": "CFB",
       "away": "Kansas Jayhawks",
       "home": "Oklahoma State Cowboys",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 6:15 PM EST",
+      "awayScore": 21,
+      "homeScore": 14,
+      "state": "in",
+      "statusText": "6:52 - 2nd",
       "date": "2026-11-28T23:15Z",
       "completed": false,
-      "inProgress": false
+      "inProgress": true
     },
     {
       "id": "401860929",
       "sport": "CFB",
       "away": "San Diego State Aztecs",
       "home": "Washington State Cougars",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 6:30 PM EST",
+      "awayScore": 7,
+      "homeScore": 7,
+      "state": "in",
+      "statusText": "11:11 - 2nd",
       "date": "2026-11-28T23:30Z",
       "completed": false,
-      "inProgress": false
+      "inProgress": true
     },
     {
       "id": "401856765",
@@ -16521,11 +16035,11 @@
       "home": "Vanderbilt Commodores",
       "awayScore": 0,
       "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 7:00 PM EST",
+      "state": "in",
+      "statusText": "3:09 - 1st",
       "date": "2026-11-29T00:00Z",
       "completed": false,
-      "inProgress": false
+      "inProgress": true
     },
     {
       "id": "401858538",
@@ -16534,10 +16048,491 @@
       "home": "Indiana Hoosiers",
       "awayScore": 0,
       "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 7:00 PM EST",
+      "state": "in",
+      "statusText": "3:41 - 1st",
       "date": "2026-11-29T00:00Z",
       "completed": false,
+      "inProgress": true
+    },
+    {
+      "id": "401856760",
+      "sport": "CFB",
+      "away": "Georgia Tech Yellow Jackets",
+      "home": "Georgia Bulldogs",
+      "awayScore": 0,
+      "homeScore": 63,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T20:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401858314",
+      "sport": "CFB",
+      "away": "Notre Dame Fighting Irish",
+      "home": "Syracuse Orange",
+      "awayScore": 52,
+      "homeScore": 17,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T17:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401858311",
+      "sport": "CFB",
+      "away": "Boston College Eagles",
+      "home": "Miami Hurricanes",
+      "awayScore": 11,
+      "homeScore": 45,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T17:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401858312",
+      "sport": "CFB",
+      "away": "Duke Blue Devils",
+      "home": "Wake Forest Demon Deacons",
+      "awayScore": 7,
+      "homeScore": 31,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T20:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401858543",
+      "sport": "CFB",
+      "away": "USC Trojans",
+      "home": "UCLA Bruins",
+      "awayScore": 45,
+      "homeScore": 10,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T20:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401856876",
+      "sport": "CFB",
+      "away": "Cincinnati Bearcats",
+      "home": "BYU Cougars",
+      "awayScore": 10,
+      "homeScore": 42,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T20:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401856761",
+      "sport": "CFB",
+      "away": "Louisville Cardinals",
+      "home": "Kentucky Wildcats",
+      "awayScore": 21,
+      "homeScore": 24,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T17:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401858540",
+      "sport": "CFB",
+      "away": "Michigan Wolverines",
+      "home": "Ohio State Buckeyes",
+      "awayScore": 0,
+      "homeScore": 45,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T17:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401858313",
+      "sport": "CFB",
+      "away": "NC State Wolfpack",
+      "home": "North Carolina Tar Heels",
+      "awayScore": 6,
+      "homeScore": 35,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T17:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401861969",
+      "sport": "CFB",
+      "away": "UConn Huskies",
+      "home": "Wyoming Cowboys",
+      "awayScore": 17,
+      "homeScore": 10,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T17:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401862842",
+      "sport": "CFB",
+      "away": "Navy Midshipmen",
+      "home": "Charlotte 49ers",
+      "awayScore": 28,
+      "homeScore": 26,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T17:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401866474",
+      "sport": "CFB",
+      "away": "Central Michigan Chippewas",
+      "home": "Ball State Cardinals",
+      "awayScore": 17,
+      "homeScore": 10,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T17:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401869954",
+      "sport": "CFB",
+      "away": "Louisiana Tech Bulldogs",
+      "home": "Georgia Southern Eagles",
+      "awayScore": 3,
+      "homeScore": 41,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T17:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401858537",
+      "sport": "CFB",
+      "away": "Illinois Fighting Illini",
+      "home": "Northwestern Wildcats",
+      "awayScore": 17,
+      "homeScore": 31,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T17:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401856758",
+      "sport": "CFB",
+      "away": "LSU Tigers",
+      "home": "Arkansas Razorbacks",
+      "awayScore": 25,
+      "homeScore": 10,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T17:45Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401862837",
+      "sport": "CFB",
+      "away": "Florida Atlantic Owls",
+      "home": "East Carolina Pirates",
+      "awayScore": 42,
+      "homeScore": 16,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T18:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401870804",
+      "sport": "CFB",
+      "away": "Kennesaw State Owls",
+      "home": "Western Kentucky Hilltoppers",
+      "awayScore": 35,
+      "homeScore": 31,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T18:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401871102",
+      "sport": "CFB",
+      "away": "Marshall Thundering Herd",
+      "home": "UL Monroe Warhawks",
+      "awayScore": 27,
+      "homeScore": 17,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T18:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401871103",
+      "sport": "CFB",
+      "away": "Southern Miss Golden Eagles",
+      "home": "Old Dominion Monarchs",
+      "awayScore": 27,
+      "homeScore": 10,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T18:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401856875",
+      "sport": "CFB",
+      "away": "UCF Knights",
+      "home": "Colorado Buffaloes",
+      "awayScore": 28,
+      "homeScore": 47,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T19:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401856878",
+      "sport": "CFB",
+      "away": "Kansas State Wildcats",
+      "home": "Iowa State Cyclones",
+      "awayScore": 20,
+      "homeScore": 38,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T19:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401862841",
+      "sport": "CFB",
+      "away": "Army Black Knights",
+      "home": "Rice Owls",
+      "awayScore": 35,
+      "homeScore": 17,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T19:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401869947",
+      "sport": "CFB",
+      "away": "Coastal Carolina Chanticleers",
+      "home": "James Madison Dukes",
+      "awayScore": 10,
+      "homeScore": 66,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T19:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401869959",
+      "sport": "CFB",
+      "away": "Louisiana Ragin' Cajuns",
+      "home": "Georgia State Panthers",
+      "awayScore": 40,
+      "homeScore": 38,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T19:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401871063",
+      "sport": "CFB",
+      "away": "Liberty Flames",
+      "home": "Missouri State Bears",
+      "awayScore": 52,
+      "homeScore": 29,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T19:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401871082",
+      "sport": "CFB",
+      "away": "Sam Houston Bearkats",
+      "home": "Florida International Panthers",
+      "awayScore": 16,
+      "homeScore": 28,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T19:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401871083",
+      "sport": "CFB",
+      "away": "New Mexico State Aggies",
+      "home": "Middle Tennessee Blue Raiders",
+      "awayScore": 35,
+      "homeScore": 49,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T19:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401858317",
+      "sport": "CFB",
+      "away": "Virginia Cavaliers",
+      "home": "Virginia Tech Hokies",
+      "awayScore": 37,
+      "homeScore": 13,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T20:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401869939",
+      "sport": "CFB",
+      "away": "Troy Trojans",
+      "home": "Arkansas State Red Wolves",
+      "awayScore": 7,
+      "homeScore": 21,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T20:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401856764",
+      "sport": "CFB",
+      "away": "South Carolina Gamecocks",
+      "home": "Clemson Tigers",
+      "awayScore": 17,
+      "homeScore": 21,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T20:10Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401858316",
+      "sport": "CFB",
+      "away": "SMU Mustangs",
+      "home": "Stanford Cardinal",
+      "awayScore": 34,
+      "homeScore": 35,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T20:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401858539",
+      "sport": "CFB",
+      "away": "Penn State Nittany Lions",
+      "home": "Maryland Terrapins",
+      "awayScore": 27,
+      "homeScore": 26,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T20:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401862839",
+      "sport": "CFB",
+      "away": "Tulane Green Wave",
+      "home": "South Florida Bulls",
+      "awayScore": 24,
+      "homeScore": 34,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T20:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401864550",
+      "sport": "CFB",
+      "away": "UTEP Miners",
+      "home": "Northern Illinois Huskies",
+      "awayScore": 24,
+      "homeScore": 31,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T20:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401866475",
+      "sport": "CFB",
+      "away": "Massachusetts Minutemen",
+      "home": "Bowling Green Falcons",
+      "awayScore": 16,
+      "homeScore": 13,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T20:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401871062",
+      "sport": "CFB",
+      "away": "Jacksonville State Gamecocks",
+      "home": "Delaware Blue Hens",
+      "awayScore": 28,
+      "homeScore": 14,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T20:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401862843",
+      "sport": "CFB",
+      "away": "UAB Blazers",
+      "home": "North Texas Mean Green",
+      "awayScore": 8,
+      "homeScore": 23,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-11-28T21:00Z",
+      "completed": true,
       "inProgress": false
     },
     {
@@ -16573,11 +16568,11 @@
       "home": "California Golden Bears",
       "awayScore": 0,
       "homeScore": 0,
-      "state": "pre",
-      "statusText": "11/28 - 7:30 PM EST",
+      "state": "in",
+      "statusText": "14:15 - 1st",
       "date": "2026-11-29T00:30Z",
       "completed": false,
-      "inProgress": false
+      "inProgress": true
     },
     {
       "id": "401856873",
@@ -16673,8 +16668,8 @@
     {
       "id": "401869546",
       "sport": "CFB",
-      "away": "Louisiana Tech",
-      "home": "TBD",
+      "away": "Louisiana Tech Bulldogs",
+      "home": "Georgia Southern Eagles",
       "awayScore": 0,
       "homeScore": 0,
       "state": "pre",
@@ -16764,7 +16759,7 @@
     {
       "id": "401869532",
       "sport": "CFB",
-      "away": "TBD",
+      "away": "North Texas Mean Green",
       "home": "UTSA Roadrunners",
       "awayScore": 0,
       "homeScore": 0,
