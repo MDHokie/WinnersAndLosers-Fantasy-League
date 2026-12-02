@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-01T11:48:07.745844+00:00",
+  "updated_at": "2026-12-02T10:50:57.007808+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 6,
@@ -4056,6 +4056,19 @@
       "inProgress": false
     },
     {
+      "id": "401873119",
+      "sport": "NFL",
+      "away": "Kansas City Chiefs",
+      "home": "Cincinnati Bengals",
+      "awayScore": 0,
+      "homeScore": 0,
+      "state": "pre",
+      "statusText": "12/13 - 1:00 PM EST",
+      "date": "2026-12-13T18:00Z",
+      "completed": false,
+      "inProgress": false
+    },
+    {
       "id": "401873110",
       "sport": "NFL",
       "away": "Atlanta Falcons",
@@ -4169,19 +4182,6 @@
       "state": "pre",
       "statusText": "12/13 - 4:05 PM EST",
       "date": "2026-12-13T21:05Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401873119",
-      "sport": "NFL",
-      "away": "Kansas City Chiefs",
-      "home": "Cincinnati Bengals",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/13 - 4:25 PM EST",
-      "date": "2026-12-13T21:25Z",
       "completed": false,
       "inProgress": false
     },
@@ -16759,8 +16759,8 @@
     {
       "id": "401869534",
       "sport": "CFB",
-      "away": "Indiana Hoosiers",
-      "home": "UCLA Bruins",
+      "away": "UCLA Bruins",
+      "home": "Indiana Hoosiers",
       "awayScore": 0,
       "homeScore": 0,
       "state": "pre",
