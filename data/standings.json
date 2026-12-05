@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-05T00:57:00.179734+00:00",
+  "updated_at": "2026-12-05T09:02:02.481829+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 6,
@@ -198,13 +198,13 @@
       "ties": 0
     },
     "CFB|Jacksonville State Gamecocks": {
-      "wins": 9,
+      "wins": 10,
       "losses": 3,
       "ties": 0
     },
     "CFB|North Dakota State Bison": {
       "wins": 10,
-      "losses": 2,
+      "losses": 3,
       "ties": 0
     },
     "CFB|Sacramento State Hornets": {
@@ -253,7 +253,7 @@
       "ties": 0
     },
     "CFB|Utah Utes": {
-      "wins": 12,
+      "wins": 13,
       "losses": 0,
       "ties": 0
     },
@@ -428,7 +428,7 @@
       "ties": 0
     },
     "CFB|Boise State Broncos": {
-      "wins": 10,
+      "wins": 11,
       "losses": 2,
       "ties": 0
     },
@@ -494,7 +494,7 @@
     },
     "CFB|Texas Tech Red Raiders": {
       "wins": 11,
-      "losses": 1,
+      "losses": 2,
       "ties": 0
     },
     "CFB|East Carolina Pirates": {
@@ -629,7 +629,7 @@
     },
     "CFB|Liberty Flames": {
       "wins": 11,
-      "losses": 1,
+      "losses": 2,
       "ties": 0
     },
     "CFB|James Madison Dukes": {
@@ -888,7 +888,7 @@
       "ties": 0
     },
     "CFB|Georgia Southern Eagles": {
-      "wins": 8,
+      "wins": 9,
       "losses": 4,
       "ties": 0
     },
@@ -939,7 +939,7 @@
     },
     "CFB|Louisiana Tech Bulldogs": {
       "wins": 9,
-      "losses": 3,
+      "losses": 4,
       "ties": 0
     },
     "CFB|Florida Atlantic Owls": {
@@ -1014,7 +1014,7 @@
     },
     "CFB|San Diego State Aztecs": {
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "CFB|Morgan State Bears": {
@@ -1033,7 +1033,7 @@
       "ties": 0
     },
     "CFB|New Mexico Lobos": {
-      "wins": 10,
+      "wins": 11,
       "losses": 2,
       "ties": 0
     },
@@ -16653,42 +16653,42 @@
       "inProgress": false
     },
     {
+      "id": "401869533",
+      "sport": "CFB",
+      "away": "Texas Tech Red Raiders",
+      "home": "Utah Utes",
+      "awayScore": 33,
+      "homeScore": 34,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-05T01:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
       "id": "401869535",
       "sport": "CFB",
       "away": "Jacksonville State Gamecocks",
       "home": "Liberty Flames",
-      "awayScore": 3,
-      "homeScore": 10,
-      "state": "in",
-      "statusText": "14:01 - 3rd",
+      "awayScore": 20,
+      "homeScore": 17,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-04T23:00Z",
-      "completed": false,
-      "inProgress": true
+      "completed": true,
+      "inProgress": false
     },
     {
       "id": "401869546",
       "sport": "CFB",
       "away": "Louisiana Tech Bulldogs",
       "home": "Georgia Southern Eagles",
-      "awayScore": 14,
-      "homeScore": 14,
-      "state": "in",
-      "statusText": "14:06 - 2nd",
+      "awayScore": 17,
+      "homeScore": 41,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-05T00:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401869533",
-      "sport": "CFB",
-      "away": "Texas Tech Red Raiders",
-      "home": "Utah Utes",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/4 - 8:00 PM EST",
-      "date": "2026-12-05T01:00Z",
-      "completed": false,
+      "completed": true,
       "inProgress": false
     },
     {
@@ -16696,12 +16696,12 @@
       "sport": "CFB",
       "away": "San Diego State Aztecs",
       "home": "Boise State Broncos",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/4 - 8:00 PM EST",
+      "awayScore": 17,
+      "homeScore": 28,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-05T01:00Z",
-      "completed": false,
+      "completed": true,
       "inProgress": false
     },
     {
@@ -16709,12 +16709,12 @@
       "sport": "CFB",
       "away": "North Dakota State Bison",
       "home": "New Mexico Lobos",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/4 - 9:00 PM EST",
+      "awayScore": 27,
+      "homeScore": 30,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-05T02:00Z",
-      "completed": false,
+      "completed": true,
       "inProgress": false
     },
     {
