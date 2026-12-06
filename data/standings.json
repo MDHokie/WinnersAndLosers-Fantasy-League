@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-06T07:29:52.701413+00:00",
+  "updated_at": "2026-12-06T17:07:28.001700+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 6,
@@ -1355,11 +1355,6 @@
     "CFB|Tennessee Tech Golden Eagles": {
       "wins": 0,
       "losses": 1,
-      "ties": 0
-    },
-    "CFB|South Carolina State Bulldogs": {
-      "wins": 0,
-      "losses": 0,
       "ties": 0
     },
     "CFB|TBD": {
@@ -16785,19 +16780,6 @@
       "statusText": "Final/OT",
       "date": "2026-12-06T01:00Z",
       "completed": true,
-      "inProgress": false
-    },
-    {
-      "id": "401874421",
-      "sport": "CFB",
-      "away": "Prairie View A&M Panthers",
-      "home": "South Carolina State Bulldogs",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/12 - 12:00 PM EST",
-      "date": "2026-12-12T17:00Z",
-      "completed": false,
       "inProgress": false
     },
     {
