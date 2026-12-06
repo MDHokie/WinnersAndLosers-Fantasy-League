@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-05T17:58:04.086897+00:00",
+  "updated_at": "2026-12-06T00:02:12.451824+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 6,
@@ -293,7 +293,7 @@
       "ties": 0
     },
     "CFB|Wake Forest Demon Deacons": {
-      "wins": 11,
+      "wins": 12,
       "losses": 1,
       "ties": 0
     },
@@ -324,7 +324,7 @@
     },
     "CFB|Buffalo Bulls": {
       "wins": 9,
-      "losses": 3,
+      "losses": 4,
       "ties": 0
     },
     "CFB|Colorado Buffaloes": {
@@ -359,7 +359,7 @@
     },
     "CFB|Miami Hurricanes": {
       "wins": 11,
-      "losses": 1,
+      "losses": 2,
       "ties": 0
     },
     "CFB|UTEP Miners": {
@@ -408,7 +408,7 @@
       "ties": 0
     },
     "CFB|Toledo Rockets": {
-      "wins": 10,
+      "wins": 11,
       "losses": 2,
       "ties": 0
     },
@@ -16718,42 +16718,42 @@
       "inProgress": false
     },
     {
+      "id": "401869545",
+      "sport": "CFB",
+      "away": "Texas Longhorns",
+      "home": "Georgia Bulldogs",
+      "awayScore": 10,
+      "homeScore": 24,
+      "state": "in",
+      "statusText": "12:15 - 4th",
+      "date": "2026-12-05T21:00Z",
+      "completed": false,
+      "inProgress": true
+    },
+    {
       "id": "401858318",
       "sport": "CFB",
       "away": "Wake Forest Demon Deacons",
       "home": "Miami Hurricanes",
-      "awayScore": 10,
-      "homeScore": 7,
-      "state": "in",
-      "statusText": "10:59 - 2nd",
+      "awayScore": 34,
+      "homeScore": 31,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-05T17:00Z",
-      "completed": false,
-      "inProgress": true
+      "completed": true,
+      "inProgress": false
     },
     {
       "id": "401869536",
       "sport": "CFB",
       "away": "Toledo Rockets",
       "home": "Buffalo Bulls",
-      "awayScore": 7,
-      "homeScore": 0,
-      "state": "in",
-      "statusText": "12:59 - 2nd",
+      "awayScore": 17,
+      "homeScore": 16,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-05T17:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401869545",
-      "sport": "CFB",
-      "away": "Texas Longhorns",
-      "home": "Georgia Bulldogs",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/5 - 4:00 PM EST",
-      "date": "2026-12-05T21:00Z",
-      "completed": false,
+      "completed": true,
       "inProgress": false
     },
     {
