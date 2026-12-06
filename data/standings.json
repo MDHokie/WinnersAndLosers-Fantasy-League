@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-06T00:02:12.451824+00:00",
+  "updated_at": "2026-12-06T07:29:52.701413+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 6,
@@ -443,7 +443,7 @@
       "ties": 0
     },
     "CFB|Georgia Bulldogs": {
-      "wins": 11,
+      "wins": 12,
       "losses": 1,
       "ties": 0
     },
@@ -454,16 +454,16 @@
     },
     "CFB|Texas Longhorns": {
       "wins": 10,
-      "losses": 2,
+      "losses": 3,
       "ties": 0
     },
     "CFB|North Texas Mean Green": {
       "wins": 8,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     },
     "CFB|Indiana Hoosiers": {
-      "wins": 10,
+      "wins": 11,
       "losses": 2,
       "ties": 0
     },
@@ -753,7 +753,7 @@
       "ties": 0
     },
     "CFB|UTSA Roadrunners": {
-      "wins": 10,
+      "wins": 11,
       "losses": 2,
       "ties": 0
     },
@@ -1044,7 +1044,7 @@
     },
     "CFB|UCLA Bruins": {
       "wins": 10,
-      "losses": 2,
+      "losses": 3,
       "ties": 0
     },
     "CFB|California Golden Bears": {
@@ -1355,6 +1355,11 @@
     "CFB|Tennessee Tech Golden Eagles": {
       "wins": 0,
       "losses": 1,
+      "ties": 0
+    },
+    "CFB|South Carolina State Bulldogs": {
+      "wins": 0,
+      "losses": 0,
       "ties": 0
     },
     "CFB|TBD": {
@@ -3861,19 +3866,6 @@
       "inProgress": false
     },
     {
-      "id": "401873096",
-      "sport": "NFL",
-      "away": "Kansas City Chiefs",
-      "home": "Los Angeles Rams",
-      "awayScore": 17,
-      "homeScore": 10,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-12-04T01:15Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
       "id": "401873098",
       "sport": "NFL",
       "away": "Detroit Lions",
@@ -4027,6 +4019,19 @@
       "statusText": "12/6 - 8:20 PM EST",
       "date": "2026-12-07T01:20Z",
       "completed": false,
+      "inProgress": false
+    },
+    {
+      "id": "401873096",
+      "sport": "NFL",
+      "away": "Kansas City Chiefs",
+      "home": "Los Angeles Rams",
+      "awayScore": 17,
+      "homeScore": 10,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-04T01:15Z",
+      "completed": true,
       "inProgress": false
     },
     {
@@ -16722,13 +16727,13 @@
       "sport": "CFB",
       "away": "Texas Longhorns",
       "home": "Georgia Bulldogs",
-      "awayScore": 10,
-      "homeScore": 24,
-      "state": "in",
-      "statusText": "12:15 - 4th",
+      "awayScore": 17,
+      "homeScore": 34,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-05T21:00Z",
-      "completed": false,
-      "inProgress": true
+      "completed": true,
+      "inProgress": false
     },
     {
       "id": "401858318",
@@ -16740,6 +16745,19 @@
       "state": "post",
       "statusText": "Final",
       "date": "2026-12-05T17:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401869534",
+      "sport": "CFB",
+      "away": "UCLA Bruins",
+      "home": "Indiana Hoosiers",
+      "awayScore": 21,
+      "homeScore": 31,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-06T01:00Z",
       "completed": true,
       "inProgress": false
     },
@@ -16757,36 +16775,23 @@
       "inProgress": false
     },
     {
-      "id": "401869534",
-      "sport": "CFB",
-      "away": "UCLA Bruins",
-      "home": "Indiana Hoosiers",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/5 - 8:00 PM EST",
-      "date": "2026-12-06T01:00Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
       "id": "401869532",
       "sport": "CFB",
       "away": "North Texas Mean Green",
       "home": "UTSA Roadrunners",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/5 - 8:00 PM EST",
+      "awayScore": 38,
+      "homeScore": 39,
+      "state": "post",
+      "statusText": "Final/OT",
       "date": "2026-12-06T01:00Z",
-      "completed": false,
+      "completed": true,
       "inProgress": false
     },
     {
       "id": "401874421",
       "sport": "CFB",
-      "away": "TBD",
-      "home": "TBD",
+      "away": "Prairie View A&M Panthers",
+      "home": "South Carolina State Bulldogs",
       "awayScore": 0,
       "homeScore": 0,
       "state": "pre",
