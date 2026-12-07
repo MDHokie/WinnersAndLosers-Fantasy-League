@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-07T08:07:16.021765+00:00",
+  "updated_at": "2026-12-07T21:52:25.250650+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 7,
@@ -16811,8 +16811,8 @@
     {
       "id": "401874404",
       "sport": "CFB",
-      "away": "North Texas Mean Green",
-      "home": "Buffalo Bulls",
+      "away": "Buffalo Bulls",
+      "home": "North Texas Mean Green",
       "awayScore": 0,
       "homeScore": 0,
       "state": "pre",
