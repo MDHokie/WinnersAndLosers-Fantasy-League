@@ -1,9 +1,9 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-06T23:20:56.821432+00:00",
+  "updated_at": "2026-12-07T08:07:16.021765+00:00",
   "team_records": {
     "NFL|New England Patriots": {
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0
     },
@@ -68,7 +68,7 @@
       "ties": 0
     },
     "NFL|Pittsburgh Steelers": {
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0
     },
@@ -79,7 +79,7 @@
     },
     "NFL|Carolina Panthers": {
       "wins": 6,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "NFL|Cleveland Browns": {
@@ -94,17 +94,17 @@
     },
     "NFL|Buffalo Bills": {
       "wins": 10,
-      "losses": 1,
+      "losses": 2,
       "ties": 0
     },
     "NFL|Houston Texans": {
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "NFL|Miami Dolphins": {
       "wins": 1,
-      "losses": 10,
+      "losses": 11,
       "ties": 0
     },
     "NFL|Las Vegas Raiders": {
@@ -118,7 +118,7 @@
       "ties": 0
     },
     "NFL|Minnesota Vikings": {
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0
     },
@@ -129,11 +129,11 @@
     },
     "NFL|Philadelphia Eagles": {
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "NFL|Arizona Cardinals": {
-      "wins": 3,
+      "wins": 4,
       "losses": 9,
       "ties": 0
     },
@@ -153,7 +153,7 @@
       "ties": 1
     },
     "NFL|Denver Broncos": {
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0
     },
@@ -3861,56 +3861,30 @@
       "inProgress": false
     },
     {
-      "id": "401873103",
+      "id": "401873108",
       "sport": "NFL",
-      "away": "Miami Dolphins",
-      "home": "Denver Broncos",
-      "awayScore": 3,
-      "homeScore": 34,
-      "state": "in",
-      "statusText": "1:19 - 3rd",
-      "date": "2026-12-06T21:05Z",
+      "away": "Dallas Cowboys",
+      "home": "Seattle Seahawks",
+      "awayScore": 0,
+      "homeScore": 0,
+      "state": "pre",
+      "statusText": "12/7 - 8:15 PM EST",
+      "date": "2026-12-08T01:15Z",
       "completed": false,
-      "inProgress": true
+      "inProgress": false
     },
     {
-      "id": "401873104",
+      "id": "401873096",
       "sport": "NFL",
-      "away": "Philadelphia Eagles",
-      "home": "Arizona Cardinals",
-      "awayScore": 35,
-      "homeScore": 27,
-      "state": "in",
-      "statusText": "0:48 - 3rd",
-      "date": "2026-12-06T21:05Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401873106",
-      "sport": "NFL",
-      "away": "Carolina Panthers",
-      "home": "Minnesota Vikings",
-      "awayScore": 3,
-      "homeScore": 20,
-      "state": "in",
-      "statusText": "10:36 - 3rd",
-      "date": "2026-12-06T21:25Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401873105",
-      "sport": "NFL",
-      "away": "Buffalo Bills",
-      "home": "New England Patriots",
-      "awayScore": 10,
-      "homeScore": 23,
-      "state": "in",
-      "statusText": "9:31 - 3rd",
-      "date": "2026-12-06T21:25Z",
-      "completed": false,
-      "inProgress": true
+      "away": "Kansas City Chiefs",
+      "home": "Los Angeles Rams",
+      "awayScore": 17,
+      "homeScore": 10,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-04T01:15Z",
+      "completed": true,
+      "inProgress": false
     },
     {
       "id": "401873098",
@@ -4004,42 +3978,68 @@
       "inProgress": false
     },
     {
-      "id": "401873107",
+      "id": "401873103",
       "sport": "NFL",
-      "away": "Houston Texans",
-      "home": "Pittsburgh Steelers",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/6 - 8:20 PM EST",
-      "date": "2026-12-07T01:20Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401873096",
-      "sport": "NFL",
-      "away": "Kansas City Chiefs",
-      "home": "Los Angeles Rams",
-      "awayScore": 17,
-      "homeScore": 10,
+      "away": "Miami Dolphins",
+      "home": "Denver Broncos",
+      "awayScore": 10,
+      "homeScore": 41,
       "state": "post",
       "statusText": "Final",
-      "date": "2026-12-04T01:15Z",
+      "date": "2026-12-06T21:05Z",
       "completed": true,
       "inProgress": false
     },
     {
-      "id": "401873108",
+      "id": "401873104",
       "sport": "NFL",
-      "away": "Dallas Cowboys",
-      "home": "Seattle Seahawks",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/7 - 8:15 PM EST",
-      "date": "2026-12-08T01:15Z",
-      "completed": false,
+      "away": "Philadelphia Eagles",
+      "home": "Arizona Cardinals",
+      "awayScore": 38,
+      "homeScore": 39,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-06T21:05Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873106",
+      "sport": "NFL",
+      "away": "Carolina Panthers",
+      "home": "Minnesota Vikings",
+      "awayScore": 17,
+      "homeScore": 30,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-06T21:25Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873105",
+      "sport": "NFL",
+      "away": "Buffalo Bills",
+      "home": "New England Patriots",
+      "awayScore": 24,
+      "homeScore": 26,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-06T21:25Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873107",
+      "sport": "NFL",
+      "away": "Houston Texans",
+      "home": "Pittsburgh Steelers",
+      "awayScore": 10,
+      "homeScore": 13,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-07T01:20Z",
+      "completed": true,
       "inProgress": false
     },
     {
@@ -16824,8 +16824,8 @@
     {
       "id": "401932016",
       "sport": "CFB",
-      "away": "Fresno State Bulldogs",
-      "home": "South Alabama Jaguars",
+      "away": "South Alabama Jaguars",
+      "home": "Fresno State Bulldogs",
       "awayScore": 0,
       "homeScore": 0,
       "state": "pre",
