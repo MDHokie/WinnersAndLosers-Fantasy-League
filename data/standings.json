@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-07T21:52:25.250650+00:00",
+  "updated_at": "2026-12-08T07:41:29.605094+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 7,
@@ -8,7 +8,7 @@
       "ties": 0
     },
     "NFL|Seattle Seahawks": {
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0
     },
@@ -144,7 +144,7 @@
     },
     "NFL|Dallas Cowboys": {
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "NFL|New York Giants": {
@@ -3861,19 +3861,6 @@
       "inProgress": false
     },
     {
-      "id": "401873108",
-      "sport": "NFL",
-      "away": "Dallas Cowboys",
-      "home": "Seattle Seahawks",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/7 - 8:15 PM EST",
-      "date": "2026-12-08T01:15Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
       "id": "401873096",
       "sport": "NFL",
       "away": "Kansas City Chiefs",
@@ -4039,6 +4026,19 @@
       "state": "post",
       "statusText": "Final",
       "date": "2026-12-07T01:20Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873108",
+      "sport": "NFL",
+      "away": "Dallas Cowboys",
+      "home": "Seattle Seahawks",
+      "awayScore": 10,
+      "homeScore": 36,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-08T01:15Z",
       "completed": true,
       "inProgress": false
     },
