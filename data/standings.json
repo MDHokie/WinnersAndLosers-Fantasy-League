@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-12T11:04:20.660344+00:00",
+  "updated_at": "2026-12-13T02:52:55.420063+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 7,
@@ -613,7 +613,7 @@
       "ties": 0
     },
     "CFB|Army Black Knights": {
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
       "ties": 0
     },
@@ -744,7 +744,7 @@
     },
     "CFB|Navy Midshipmen": {
       "wins": 5,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "CFB|UT Rio Grande Valley Vaqueros": {
@@ -16787,12 +16787,12 @@
       "sport": "CFB",
       "away": "Navy Midshipmen",
       "home": "Army Black Knights",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/12 - 3:00 PM EST",
+      "awayScore": 24,
+      "homeScore": 27,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-12T20:00Z",
-      "completed": false,
+      "completed": true,
       "inProgress": false
     },
     {
