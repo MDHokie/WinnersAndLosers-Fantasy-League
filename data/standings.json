@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-15T05:04:41.652116+00:00",
+  "updated_at": "2026-12-16T01:10:30.988779+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 7,
@@ -4453,19 +4453,6 @@
       "inProgress": false
     },
     {
-      "id": "401873123",
-      "sport": "NFL",
-      "away": "Pittsburgh Steelers",
-      "home": "Jacksonville Jaguars",
-      "awayScore": 9,
-      "homeScore": 27,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-12-15T01:15Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
       "id": "401873109",
       "sport": "NFL",
       "away": "Minnesota Vikings",
@@ -4644,6 +4631,19 @@
       "state": "post",
       "statusText": "Final",
       "date": "2026-12-14T01:20Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873123",
+      "sport": "NFL",
+      "away": "Pittsburgh Steelers",
+      "home": "Jacksonville Jaguars",
+      "awayScore": 9,
+      "homeScore": 27,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-15T01:15Z",
       "completed": true,
       "inProgress": false
     },
@@ -26869,13 +26869,13 @@
       "sport": "CFB",
       "away": "Kennesaw State Owls",
       "home": "Tulsa Golden Hurricane",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/15 - 5:30 PM EST",
+      "awayScore": 20,
+      "homeScore": 21,
+      "state": "in",
+      "statusText": "14:07 - 4th",
       "date": "2026-12-15T22:30Z",
       "completed": false,
-      "inProgress": false
+      "inProgress": true
     },
     {
       "id": "401874404",
