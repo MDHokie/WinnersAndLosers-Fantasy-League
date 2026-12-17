@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-17T02:24:26.905248+00:00",
+  "updated_at": "2026-12-17T09:47:49.658864+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 7,
@@ -1028,7 +1028,7 @@
       "ties": 0
     },
     "CFB|Fresno State Bulldogs": {
-      "wins": 6,
+      "wins": 7,
       "losses": 6,
       "ties": 0
     },
@@ -1464,7 +1464,7 @@
     },
     "CFB|South Alabama Jaguars": {
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "CFB|Central State Marauders": {
@@ -26895,13 +26895,13 @@
       "sport": "CFB",
       "away": "South Alabama Jaguars",
       "home": "Fresno State Bulldogs",
-      "awayScore": 0,
-      "homeScore": 24,
-      "state": "in",
-      "statusText": "13:24 - 3rd",
+      "awayScore": 7,
+      "homeScore": 38,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-17T00:30Z",
-      "completed": false,
-      "inProgress": true
+      "completed": true,
+      "inProgress": false
     },
     {
       "id": "401874405",
