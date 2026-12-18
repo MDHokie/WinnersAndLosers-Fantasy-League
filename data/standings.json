@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-18T18:53:38.697641+00:00",
+  "updated_at": "2026-12-18T22:46:33.979242+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 7,
@@ -1228,7 +1228,7 @@
       "ties": 0
     },
     "CFB|UConn Huskies": {
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0
     },
@@ -1514,7 +1514,7 @@
     },
     "CFB|Florida Atlantic Owls": {
       "wins": 8,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     },
     "CFB|Florida Gators": {
@@ -26904,29 +26904,29 @@
       "inProgress": false
     },
     {
-      "id": "401874405",
-      "sport": "CFB",
-      "away": "UConn Huskies",
-      "home": "Florida Atlantic Owls",
-      "awayScore": 35,
-      "homeScore": 7,
-      "state": "in",
-      "statusText": "12:57 - 4th",
-      "date": "2026-12-18T16:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
       "id": "401874406",
       "sport": "CFB",
       "away": "Cincinnati Bearcats",
       "home": "Alabama Crimson Tide",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/18 - 2:30 PM EST",
+      "awayScore": 20,
+      "homeScore": 34,
+      "state": "in",
+      "statusText": "3:13 - 4th",
       "date": "2026-12-18T19:30Z",
       "completed": false,
+      "inProgress": true
+    },
+    {
+      "id": "401874405",
+      "sport": "CFB",
+      "away": "UConn Huskies",
+      "home": "Florida Atlantic Owls",
+      "awayScore": 42,
+      "homeScore": 17,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-18T16:00Z",
+      "completed": true,
       "inProgress": false
     },
     {
