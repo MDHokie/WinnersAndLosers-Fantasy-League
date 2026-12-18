@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-18T00:37:00.250746+00:00",
+  "updated_at": "2026-12-18T06:34:18.450771+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 7,
@@ -13,7 +13,7 @@
       "ties": 0
     },
     "NFL|San Francisco 49ers": {
-      "wins": 12,
+      "wins": 13,
       "losses": 1,
       "ties": 0
     },
@@ -139,7 +139,7 @@
     },
     "NFL|Los Angeles Chargers": {
       "wins": 2,
-      "losses": 11,
+      "losses": 12,
       "ties": 0
     },
     "NFL|Dallas Cowboys": {
@@ -4652,12 +4652,12 @@
       "sport": "NFL",
       "away": "San Francisco 49ers",
       "home": "Los Angeles Chargers",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/17 - 8:15 PM EST",
+      "awayScore": 31,
+      "homeScore": 21,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-18T01:15Z",
-      "completed": false,
+      "completed": true,
       "inProgress": false
     },
     {
