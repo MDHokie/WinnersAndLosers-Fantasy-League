@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-19T02:09:06.704637+00:00",
+  "updated_at": "2026-12-19T07:53:48.066128+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 7,
@@ -1104,7 +1104,7 @@
     },
     "CFB|Indiana Hoosiers": {
       "wins": 11,
-      "losses": 2,
+      "losses": 3,
       "ties": 0
     },
     "CFB|Missouri State Bears": {
@@ -1143,7 +1143,7 @@
       "ties": 0
     },
     "CFB|BYU Cougars": {
-      "wins": 10,
+      "wins": 11,
       "losses": 2,
       "ties": 0
     },
@@ -4648,19 +4648,6 @@
       "inProgress": false
     },
     {
-      "id": "401873124",
-      "sport": "NFL",
-      "away": "San Francisco 49ers",
-      "home": "Los Angeles Chargers",
-      "awayScore": 31,
-      "homeScore": 21,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-12-18T01:15Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
       "id": "401873125",
       "sport": "NFL",
       "away": "Seattle Seahawks",
@@ -4684,6 +4671,19 @@
       "statusText": "12/19 - 8:20 PM EST",
       "date": "2026-12-20T01:20Z",
       "completed": false,
+      "inProgress": false
+    },
+    {
+      "id": "401873124",
+      "sport": "NFL",
+      "away": "San Francisco 49ers",
+      "home": "Los Angeles Chargers",
+      "awayScore": 31,
+      "homeScore": 21,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-18T01:15Z",
+      "completed": true,
       "inProgress": false
     },
     {
@@ -26908,13 +26908,13 @@
       "sport": "CFB",
       "away": "Indiana Hoosiers",
       "home": "BYU Cougars",
-      "awayScore": 7,
-      "homeScore": 21,
-      "state": "in",
-      "statusText": "8:35 - 2nd",
+      "awayScore": 21,
+      "homeScore": 31,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-19T01:00Z",
-      "completed": false,
-      "inProgress": true
+      "completed": true,
+      "inProgress": false
     },
     {
       "id": "401874406",
@@ -27387,7 +27387,7 @@
     {
       "id": "401874342",
       "sport": "CFB",
-      "away": "TBD",
+      "away": "BYU Cougars",
       "home": "Georgia Bulldogs",
       "awayScore": 0,
       "homeScore": 0,
