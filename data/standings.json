@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-18T22:46:33.979242+00:00",
+  "updated_at": "2026-12-19T02:09:06.704637+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 7,
@@ -1138,7 +1138,7 @@
       "ties": 0
     },
     "CFB|Alabama Crimson Tide": {
-      "wins": 9,
+      "wins": 10,
       "losses": 3,
       "ties": 0
     },
@@ -1329,7 +1329,7 @@
     },
     "CFB|Cincinnati Bearcats": {
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "CFB|Tulane Green Wave": {
@@ -26904,17 +26904,30 @@
       "inProgress": false
     },
     {
+      "id": "401874295",
+      "sport": "CFB",
+      "away": "Indiana Hoosiers",
+      "home": "BYU Cougars",
+      "awayScore": 7,
+      "homeScore": 21,
+      "state": "in",
+      "statusText": "8:35 - 2nd",
+      "date": "2026-12-19T01:00Z",
+      "completed": false,
+      "inProgress": true
+    },
+    {
       "id": "401874406",
       "sport": "CFB",
       "away": "Cincinnati Bearcats",
       "home": "Alabama Crimson Tide",
-      "awayScore": 20,
-      "homeScore": 34,
-      "state": "in",
-      "statusText": "3:13 - 4th",
+      "awayScore": 27,
+      "homeScore": 37,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-18T19:30Z",
-      "completed": false,
-      "inProgress": true
+      "completed": true,
+      "inProgress": false
     },
     {
       "id": "401874405",
@@ -26927,19 +26940,6 @@
       "statusText": "Final",
       "date": "2026-12-18T16:00Z",
       "completed": true,
-      "inProgress": false
-    },
-    {
-      "id": "401874295",
-      "sport": "CFB",
-      "away": "Indiana Hoosiers",
-      "home": "BYU Cougars",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/18 - 8:00 PM EST",
-      "date": "2026-12-19T01:00Z",
-      "completed": false,
       "inProgress": false
     },
     {
