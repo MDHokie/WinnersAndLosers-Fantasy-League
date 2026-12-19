@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-19T14:09:34.488688+00:00",
+  "updated_at": "2026-12-19T18:24:42.045277+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 7,
@@ -26947,13 +26947,13 @@
       "sport": "CFB",
       "away": "Iowa Hawkeyes",
       "home": "Tennessee Volunteers",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/19 - 12:00 PM EST",
+      "awayScore": 16,
+      "homeScore": 7,
+      "state": "in",
+      "statusText": "6:43 - 2nd",
       "date": "2026-12-19T17:00Z",
       "completed": false,
-      "inProgress": false
+      "inProgress": true
     },
     {
       "id": "401874297",
