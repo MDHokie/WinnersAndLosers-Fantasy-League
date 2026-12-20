@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-20T06:18:16.321948+00:00",
+  "updated_at": "2026-12-20T13:17:43.292408+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 7,
@@ -27459,6 +27459,19 @@
       "state": "pre",
       "statusText": "1/2 - 7:30 PM EST",
       "date": "2027-01-03T00:30Z",
+      "completed": false,
+      "inProgress": false
+    },
+    {
+      "id": "401934117",
+      "sport": "CFB",
+      "away": "South Dakota State Jackrabbits",
+      "home": "Montana State Bobcats",
+      "awayScore": 0,
+      "homeScore": 0,
+      "state": "pre",
+      "statusText": "1/11 - 7:30 PM EST",
+      "date": "2027-01-12T00:30Z",
       "completed": false,
       "inProgress": false
     },
