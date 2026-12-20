@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-20T00:56:54.717329+00:00",
+  "updated_at": "2026-12-20T06:18:16.321948+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 7,
@@ -74,7 +74,7 @@
     },
     "NFL|Chicago Bears": {
       "wins": 11,
-      "losses": 2,
+      "losses": 3,
       "ties": 0
     },
     "NFL|Carolina Panthers": {
@@ -93,7 +93,7 @@
       "ties": 0
     },
     "NFL|Buffalo Bills": {
-      "wins": 11,
+      "wins": 12,
       "losses": 2,
       "ties": 0
     },
@@ -769,7 +769,7 @@
     },
     "CFB|Stephen F. Austin Lumberjacks": {
       "wins": 13,
-      "losses": 1,
+      "losses": 2,
       "ties": 0
     },
     "CFB|McNeese Cowboys": {
@@ -918,7 +918,7 @@
       "ties": 0
     },
     "CFB|Montana State Bobcats": {
-      "wins": 13,
+      "wins": 14,
       "losses": 1,
       "ties": 0
     },
@@ -1013,7 +1013,7 @@
       "ties": 0
     },
     "CFB|Miami Hurricanes": {
-      "wins": 11,
+      "wins": 12,
       "losses": 2,
       "ties": 0
     },
@@ -1129,7 +1129,7 @@
     },
     "CFB|Texas Tech Red Raiders": {
       "wins": 11,
-      "losses": 2,
+      "losses": 3,
       "ties": 0
     },
     "CFB|East Carolina Pirates": {
@@ -4648,45 +4648,6 @@
       "inProgress": false
     },
     {
-      "id": "401873125",
-      "sport": "NFL",
-      "away": "Seattle Seahawks",
-      "home": "Philadelphia Eagles",
-      "awayScore": 25,
-      "homeScore": 17,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-12-19T22:00Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
-      "id": "401873126",
-      "sport": "NFL",
-      "away": "Chicago Bears",
-      "home": "Buffalo Bills",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/19 - 8:20 PM EST",
-      "date": "2026-12-20T01:20Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401873124",
-      "sport": "NFL",
-      "away": "San Francisco 49ers",
-      "home": "Los Angeles Chargers",
-      "awayScore": 31,
-      "homeScore": 21,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-12-18T01:15Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
       "id": "401873133",
       "sport": "NFL",
       "away": "Miami Dolphins",
@@ -4840,6 +4801,45 @@
       "statusText": "12/20 - 8:20 PM EST",
       "date": "2026-12-21T01:20Z",
       "completed": false,
+      "inProgress": false
+    },
+    {
+      "id": "401873124",
+      "sport": "NFL",
+      "away": "San Francisco 49ers",
+      "home": "Los Angeles Chargers",
+      "awayScore": 31,
+      "homeScore": 21,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-18T01:15Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873125",
+      "sport": "NFL",
+      "away": "Seattle Seahawks",
+      "home": "Philadelphia Eagles",
+      "awayScore": 25,
+      "homeScore": 17,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-19T22:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873126",
+      "sport": "NFL",
+      "away": "Chicago Bears",
+      "home": "Buffalo Bills",
+      "awayScore": 28,
+      "homeScore": 34,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-20T01:20Z",
+      "completed": true,
       "inProgress": false
     },
     {
@@ -26943,19 +26943,6 @@
       "inProgress": false
     },
     {
-      "id": "401874298",
-      "sport": "CFB",
-      "away": "Texas Tech Red Raiders",
-      "home": "Miami Hurricanes",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "in",
-      "statusText": "8:56 - 1st",
-      "date": "2026-12-20T00:30Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
       "id": "401874297",
       "sport": "CFB",
       "away": "Boise State Broncos",
@@ -26982,6 +26969,19 @@
       "inProgress": false
     },
     {
+      "id": "401874298",
+      "sport": "CFB",
+      "away": "Texas Tech Red Raiders",
+      "home": "Miami Hurricanes",
+      "awayScore": 33,
+      "homeScore": 35,
+      "state": "post",
+      "statusText": "Final/2OT",
+      "date": "2026-12-20T00:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
       "id": "401935634",
       "sport": "CFB",
       "away": "South Dakota Coyotes",
@@ -26999,12 +26999,12 @@
       "sport": "CFB",
       "away": "Stephen F. Austin Lumberjacks",
       "home": "Montana State Bobcats",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/19 - 8:00 PM EST",
+      "awayScore": 20,
+      "homeScore": 32,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-20T01:00Z",
-      "completed": false,
+      "completed": true,
       "inProgress": false
     },
     {
@@ -27309,7 +27309,7 @@
     {
       "id": "401874299",
       "sport": "CFB",
-      "away": "TBD",
+      "away": "Miami Hurricanes",
       "home": "Utah Utes",
       "awayScore": 0,
       "homeScore": 0,
