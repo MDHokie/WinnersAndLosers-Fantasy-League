@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-20T22:22:13.651151+00:00",
+  "updated_at": "2026-12-21T02:01:43.768816+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 7,
@@ -18,7 +18,7 @@
       "ties": 0
     },
     "NFL|Los Angeles Rams": {
-      "wins": 7,
+      "wins": 8,
       "losses": 6,
       "ties": 0
     },
@@ -43,7 +43,7 @@
       "ties": 0
     },
     "NFL|New York Jets": {
-      "wins": 4,
+      "wins": 5,
       "losses": 9,
       "ties": 0
     },
@@ -109,7 +109,7 @@
     },
     "NFL|Las Vegas Raiders": {
       "wins": 5,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     "NFL|Green Bay Packers": {
@@ -134,7 +134,7 @@
     },
     "NFL|Arizona Cardinals": {
       "wins": 4,
-      "losses": 9,
+      "losses": 10,
       "ties": 0
     },
     "NFL|Los Angeles Chargers": {
@@ -144,7 +144,7 @@
     },
     "NFL|Dallas Cowboys": {
       "wins": 5,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     "NFL|New York Giants": {
@@ -153,7 +153,7 @@
       "ties": 1
     },
     "NFL|Denver Broncos": {
-      "wins": 10,
+      "wins": 11,
       "losses": 3,
       "ties": 0
     },
@@ -4648,41 +4648,15 @@
       "inProgress": false
     },
     {
-      "id": "401873135",
+      "id": "401873138",
       "sport": "NFL",
-      "away": "New York Jets",
-      "home": "Arizona Cardinals",
-      "awayScore": 17,
-      "homeScore": 0,
-      "state": "in",
-      "statusText": "1:33 - 2nd",
-      "date": "2026-12-20T21:05Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401873137",
-      "sport": "NFL",
-      "away": "Denver Broncos",
-      "home": "Las Vegas Raiders",
+      "away": "Detroit Lions",
+      "home": "Minnesota Vikings",
       "awayScore": 10,
-      "homeScore": 10,
-      "state": "in",
-      "statusText": "7:17 - 2nd",
-      "date": "2026-12-20T21:25Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401873136",
-      "sport": "NFL",
-      "away": "Dallas Cowboys",
-      "home": "Los Angeles Rams",
-      "awayScore": 6,
       "homeScore": 7,
       "state": "in",
-      "statusText": "5:02 - 2nd",
-      "date": "2026-12-20T21:25Z",
+      "statusText": "12:39 - 2nd",
+      "date": "2026-12-21T01:20Z",
       "completed": false,
       "inProgress": true
     },
@@ -4791,16 +4765,42 @@
       "inProgress": false
     },
     {
-      "id": "401873138",
+      "id": "401873135",
       "sport": "NFL",
-      "away": "Detroit Lions",
-      "home": "Minnesota Vikings",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/20 - 8:20 PM EST",
-      "date": "2026-12-21T01:20Z",
-      "completed": false,
+      "away": "New York Jets",
+      "home": "Arizona Cardinals",
+      "awayScore": 35,
+      "homeScore": 14,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-20T21:05Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873137",
+      "sport": "NFL",
+      "away": "Denver Broncos",
+      "home": "Las Vegas Raiders",
+      "awayScore": 31,
+      "homeScore": 30,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-20T21:25Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873136",
+      "sport": "NFL",
+      "away": "Dallas Cowboys",
+      "home": "Los Angeles Rams",
+      "awayScore": 23,
+      "homeScore": 30,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-20T21:25Z",
+      "completed": true,
       "inProgress": false
     },
     {
