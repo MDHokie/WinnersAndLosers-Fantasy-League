@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-22T16:44:39.269742+00:00",
+  "updated_at": "2026-12-22T21:56:50.540240+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 8,
@@ -27038,13 +27038,13 @@
       "sport": "CFB",
       "away": "Delaware Blue Hens",
       "home": "Miami (OH) RedHawks",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/22 - 1:30 PM EST",
+      "awayScore": 9,
+      "homeScore": 28,
+      "state": "in",
+      "statusText": "End of 4th",
       "date": "2026-12-22T18:30Z",
       "completed": false,
-      "inProgress": false
+      "inProgress": true
     },
     {
       "id": "401874410",
