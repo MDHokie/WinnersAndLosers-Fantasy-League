@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-23T17:15:59.110751+00:00",
+  "updated_at": "2026-12-23T22:55:21.006156+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 8,
@@ -579,7 +579,7 @@
     },
     "CFB|Jacksonville State Gamecocks": {
       "wins": 10,
-      "losses": 3,
+      "losses": 4,
       "ties": 0
     },
     "CFB|North Dakota State Bison": {
@@ -1548,7 +1548,7 @@
       "ties": 0
     },
     "CFB|Louisiana Ragin' Cajuns": {
-      "wins": 9,
+      "wins": 10,
       "losses": 3,
       "ties": 0
     },
@@ -27073,29 +27073,29 @@
       "inProgress": false
     },
     {
-      "id": "401874412",
-      "sport": "CFB",
-      "away": "Louisiana Ragin' Cajuns",
-      "home": "Jacksonville State Gamecocks",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/23 - 2:00 PM EST",
-      "date": "2026-12-23T19:00Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
       "id": "401874413",
       "sport": "CFB",
       "away": "UTSA Roadrunners",
       "home": "Air Force Falcons",
       "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/23 - 5:30 PM EST",
+      "homeScore": 7,
+      "state": "in",
+      "statusText": "7:32 - 1st",
       "date": "2026-12-23T22:30Z",
       "completed": false,
+      "inProgress": true
+    },
+    {
+      "id": "401874412",
+      "sport": "CFB",
+      "away": "Louisiana Ragin' Cajuns",
+      "home": "Jacksonville State Gamecocks",
+      "awayScore": 31,
+      "homeScore": 25,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-23T19:00Z",
+      "completed": true,
       "inProgress": false
     },
     {
