@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-24T17:43:49.641764+00:00",
+  "updated_at": "2026-12-24T22:52:38.434585+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 8,
@@ -27129,13 +27129,13 @@
       "sport": "CFB",
       "away": "Wyoming Cowboys",
       "home": "Tulane Green Wave",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/24 - 2:30 PM EST",
+      "awayScore": 34,
+      "homeScore": 26,
+      "state": "in",
+      "statusText": "1:54 - 4th",
       "date": "2026-12-24T19:30Z",
       "completed": false,
-      "inProgress": false
+      "inProgress": true
     },
     {
       "id": "401874416",
