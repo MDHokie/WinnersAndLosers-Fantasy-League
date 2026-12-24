@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-24T03:14:51.684513+00:00",
+  "updated_at": "2026-12-24T10:34:43.597039+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 8,
@@ -703,7 +703,7 @@
       "ties": 0
     },
     "CFB|Stanford Cardinal": {
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0
     },
@@ -1184,7 +1184,7 @@
     },
     "CFB|Oregon State Beavers": {
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "CFB|Houston Cougars": {
@@ -1249,7 +1249,7 @@
     },
     "CFB|Liberty Flames": {
       "wins": 11,
-      "losses": 2,
+      "losses": 3,
       "ties": 0
     },
     "CFB|James Madison Dukes": {
@@ -1573,7 +1573,7 @@
       "ties": 0
     },
     "CFB|New Mexico Lobos": {
-      "wins": 11,
+      "wins": 12,
       "losses": 2,
       "ties": 0
     },
@@ -27073,32 +27073,6 @@
       "inProgress": false
     },
     {
-      "id": "401915245",
-      "sport": "CFB",
-      "away": "Stanford Cardinal",
-      "home": "Oregon State Beavers",
-      "awayScore": 33,
-      "homeScore": 21,
-      "state": "in",
-      "statusText": "End of 3rd",
-      "date": "2026-12-24T00:30Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401874414",
-      "sport": "CFB",
-      "away": "Liberty Flames",
-      "home": "New Mexico Lobos",
-      "awayScore": 3,
-      "homeScore": 6,
-      "state": "in",
-      "statusText": "4:41 - 2nd",
-      "date": "2026-12-24T02:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
       "id": "401874412",
       "sport": "CFB",
       "away": "Louisiana Ragin' Cajuns",
@@ -27121,6 +27095,32 @@
       "state": "post",
       "statusText": "Final",
       "date": "2026-12-23T22:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401915245",
+      "sport": "CFB",
+      "away": "Stanford Cardinal",
+      "home": "Oregon State Beavers",
+      "awayScore": 50,
+      "homeScore": 35,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-24T00:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401874414",
+      "sport": "CFB",
+      "away": "Liberty Flames",
+      "home": "New Mexico Lobos",
+      "awayScore": 20,
+      "homeScore": 34,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-24T02:00Z",
       "completed": true,
       "inProgress": false
     },
