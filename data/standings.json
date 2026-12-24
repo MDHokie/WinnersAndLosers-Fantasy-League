@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-23T22:55:21.006156+00:00",
+  "updated_at": "2026-12-24T03:14:51.684513+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 8,
@@ -1298,7 +1298,7 @@
       "ties": 0
     },
     "CFB|Air Force Falcons": {
-      "wins": 9,
+      "wins": 10,
       "losses": 3,
       "ties": 0
     },
@@ -1354,7 +1354,7 @@
     },
     "CFB|UTSA Roadrunners": {
       "wins": 11,
-      "losses": 2,
+      "losses": 3,
       "ties": 0
     },
     "CFB|App State Mountaineers": {
@@ -27073,15 +27073,28 @@
       "inProgress": false
     },
     {
-      "id": "401874413",
+      "id": "401915245",
       "sport": "CFB",
-      "away": "UTSA Roadrunners",
-      "home": "Air Force Falcons",
-      "awayScore": 0,
-      "homeScore": 7,
+      "away": "Stanford Cardinal",
+      "home": "Oregon State Beavers",
+      "awayScore": 33,
+      "homeScore": 21,
       "state": "in",
-      "statusText": "7:32 - 1st",
-      "date": "2026-12-23T22:30Z",
+      "statusText": "End of 3rd",
+      "date": "2026-12-24T00:30Z",
+      "completed": false,
+      "inProgress": true
+    },
+    {
+      "id": "401874414",
+      "sport": "CFB",
+      "away": "Liberty Flames",
+      "home": "New Mexico Lobos",
+      "awayScore": 3,
+      "homeScore": 6,
+      "state": "in",
+      "statusText": "4:41 - 2nd",
+      "date": "2026-12-24T02:00Z",
       "completed": false,
       "inProgress": true
     },
@@ -27099,29 +27112,16 @@
       "inProgress": false
     },
     {
-      "id": "401915245",
+      "id": "401874413",
       "sport": "CFB",
-      "away": "Stanford Cardinal",
-      "home": "Oregon State Beavers",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/23 - 7:30 PM EST",
-      "date": "2026-12-24T00:30Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401874414",
-      "sport": "CFB",
-      "away": "Liberty Flames",
-      "home": "New Mexico Lobos",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/23 - 9:00 PM EST",
-      "date": "2026-12-24T02:00Z",
-      "completed": false,
+      "away": "UTSA Roadrunners",
+      "home": "Air Force Falcons",
+      "awayScore": 7,
+      "homeScore": 31,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-23T22:30Z",
+      "completed": true,
       "inProgress": false
     },
     {
