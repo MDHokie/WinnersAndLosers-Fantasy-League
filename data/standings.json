@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-24T22:52:38.434585+00:00",
+  "updated_at": "2026-12-25T03:05:17.955123+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 8,
@@ -1334,7 +1334,7 @@
     },
     "CFB|Tulane Green Wave": {
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "CFB|Duke Blue Devils": {
@@ -1388,7 +1388,7 @@
       "ties": 0
     },
     "CFB|Wyoming Cowboys": {
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0
     },
@@ -4860,13 +4860,13 @@
       "sport": "NFL",
       "away": "Houston Texans",
       "home": "Philadelphia Eagles",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/24 - 8:15 PM EST",
+      "awayScore": 10,
+      "homeScore": 7,
+      "state": "in",
+      "statusText": "10:35 - 3rd",
       "date": "2026-12-25T01:15Z",
       "completed": false,
-      "inProgress": false
+      "inProgress": true
     },
     {
       "id": "401873141",
@@ -27125,29 +27125,29 @@
       "inProgress": false
     },
     {
+      "id": "401874416",
+      "sport": "CFB",
+      "away": "San Diego State Aztecs",
+      "home": "UNLV Rebels",
+      "awayScore": 25,
+      "homeScore": 40,
+      "state": "in",
+      "statusText": "6:57 - 4th",
+      "date": "2026-12-25T00:00Z",
+      "completed": false,
+      "inProgress": true
+    },
+    {
       "id": "401874415",
       "sport": "CFB",
       "away": "Wyoming Cowboys",
       "home": "Tulane Green Wave",
       "awayScore": 34,
       "homeScore": 26,
-      "state": "in",
-      "statusText": "1:54 - 4th",
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-24T19:30Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401874416",
-      "sport": "CFB",
-      "away": "San Diego State Aztecs",
-      "home": "UNLV Rebels",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/24 - 7:00 PM EST",
-      "date": "2026-12-25T00:00Z",
-      "completed": false,
+      "completed": true,
       "inProgress": false
     },
     {
