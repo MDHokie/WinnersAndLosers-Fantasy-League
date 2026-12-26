@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-26T16:23:39.885237+00:00",
+  "updated_at": "2026-12-26T20:53:15.332448+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 8,
@@ -554,7 +554,7 @@
     },
     "CFB|Virginia Cavaliers": {
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "CFB|Lehigh Mountain Hawks": {
@@ -1533,7 +1533,7 @@
       "ties": 0
     },
     "CFB|Northwestern Wildcats": {
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0
     },
@@ -27151,30 +27151,17 @@
       "inProgress": false
     },
     {
-      "id": "401874417",
-      "sport": "CFB",
-      "away": "Virginia Cavaliers",
-      "home": "Northwestern Wildcats",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/26 - 12:00 PM EST",
-      "date": "2026-12-26T17:00Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
       "id": "401874418",
       "sport": "CFB",
       "away": "James Madison Dukes",
       "home": "Pittsburgh Panthers",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/26 - 2:00 PM EST",
+      "awayScore": 21,
+      "homeScore": 10,
+      "state": "in",
+      "statusText": "Halftime",
       "date": "2026-12-26T19:00Z",
       "completed": false,
-      "inProgress": false
+      "inProgress": true
     },
     {
       "id": "401874419",
@@ -27182,11 +27169,24 @@
       "away": "Illinois Fighting Illini",
       "home": "North Carolina Tar Heels",
       "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/26 - 3:30 PM EST",
+      "homeScore": 7,
+      "state": "in",
+      "statusText": "5:51 - 1st",
       "date": "2026-12-26T20:30Z",
       "completed": false,
+      "inProgress": true
+    },
+    {
+      "id": "401874417",
+      "sport": "CFB",
+      "away": "Virginia Cavaliers",
+      "home": "Northwestern Wildcats",
+      "awayScore": 14,
+      "homeScore": 20,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-26T17:00Z",
+      "completed": true,
       "inProgress": false
     },
     {
