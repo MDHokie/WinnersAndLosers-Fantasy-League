@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-25T22:53:18.841605+00:00",
+  "updated_at": "2026-12-26T02:59:14.924114+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 8,
@@ -93,7 +93,7 @@
       "ties": 0
     },
     "NFL|Buffalo Bills": {
-      "wins": 12,
+      "wins": 13,
       "losses": 2,
       "ties": 0
     },
@@ -154,7 +154,7 @@
     },
     "NFL|Denver Broncos": {
       "wins": 11,
-      "losses": 3,
+      "losses": 4,
       "ties": 0
     },
     "NFL|Kansas City Chiefs": {
@@ -4856,15 +4856,15 @@
       "inProgress": false
     },
     {
-      "id": "401873142",
+      "id": "401873143",
       "sport": "NFL",
-      "away": "Buffalo Bills",
-      "home": "Denver Broncos",
+      "away": "Los Angeles Rams",
+      "home": "Seattle Seahawks",
       "awayScore": 10,
-      "homeScore": 3,
+      "homeScore": 10,
       "state": "in",
-      "statusText": "1:17 - 2nd",
-      "date": "2026-12-25T21:30Z",
+      "statusText": "13:39 - 3rd",
+      "date": "2026-12-26T01:15Z",
       "completed": false,
       "inProgress": true
     },
@@ -4882,16 +4882,16 @@
       "inProgress": false
     },
     {
-      "id": "401873143",
+      "id": "401873142",
       "sport": "NFL",
-      "away": "Los Angeles Rams",
-      "home": "Seattle Seahawks",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/25 - 8:15 PM EST",
-      "date": "2026-12-26T01:15Z",
-      "completed": false,
+      "away": "Buffalo Bills",
+      "home": "Denver Broncos",
+      "awayScore": 24,
+      "homeScore": 20,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-25T21:30Z",
+      "completed": true,
       "inProgress": false
     },
     {
