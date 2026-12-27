@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-26T20:53:15.332448+00:00",
+  "updated_at": "2026-12-27T00:46:04.022837+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 8,
@@ -28,7 +28,7 @@
       "ties": 0
     },
     "NFL|Cincinnati Bengals": {
-      "wins": 9,
+      "wins": 10,
       "losses": 5,
       "ties": 0
     },
@@ -59,7 +59,7 @@
     },
     "NFL|Indianapolis Colts": {
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0
     },
     "NFL|Atlanta Falcons": {
@@ -459,7 +459,7 @@
     },
     "CFB|North Carolina Tar Heels": {
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "CFB|TCU Horned Frogs": {
@@ -1008,7 +1008,7 @@
       "ties": 0
     },
     "CFB|Illinois Fighting Illini": {
-      "wins": 6,
+      "wins": 7,
       "losses": 6,
       "ties": 0
     },
@@ -1253,7 +1253,7 @@
       "ties": 0
     },
     "CFB|James Madison Dukes": {
-      "wins": 9,
+      "wins": 10,
       "losses": 3,
       "ties": 0
     },
@@ -1264,7 +1264,7 @@
     },
     "CFB|Pittsburgh Panthers": {
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "CFB|Georgetown Hoyas": {
@@ -4860,12 +4860,12 @@
       "sport": "NFL",
       "away": "Cincinnati Bengals",
       "home": "Indianapolis Colts",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/26 - 4:30 PM EST",
+      "awayScore": 41,
+      "homeScore": 23,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-26T21:30Z",
-      "completed": false,
+      "completed": true,
       "inProgress": false
     },
     {
@@ -27151,28 +27151,28 @@
       "inProgress": false
     },
     {
-      "id": "401874418",
+      "id": "401874420",
       "sport": "CFB",
-      "away": "James Madison Dukes",
-      "home": "Pittsburgh Panthers",
+      "away": "Marshall Thundering Herd",
+      "home": "Central Michigan Chippewas",
       "awayScore": 21,
-      "homeScore": 10,
+      "homeScore": 24,
       "state": "in",
-      "statusText": "Halftime",
-      "date": "2026-12-26T19:00Z",
+      "statusText": "8:50 - 3rd",
+      "date": "2026-12-26T22:30Z",
       "completed": false,
       "inProgress": true
     },
     {
-      "id": "401874419",
+      "id": "401874422",
       "sport": "CFB",
-      "away": "Illinois Fighting Illini",
-      "home": "North Carolina Tar Heels",
+      "away": "Minnesota Golden Gophers",
+      "home": "UCF Knights",
       "awayScore": 0,
-      "homeScore": 7,
+      "homeScore": 0,
       "state": "in",
-      "statusText": "5:51 - 1st",
-      "date": "2026-12-26T20:30Z",
+      "statusText": "10:41 - 1st",
+      "date": "2026-12-27T00:30Z",
       "completed": false,
       "inProgress": true
     },
@@ -27190,29 +27190,29 @@
       "inProgress": false
     },
     {
-      "id": "401874420",
+      "id": "401874418",
       "sport": "CFB",
-      "away": "Marshall Thundering Herd",
-      "home": "Central Michigan Chippewas",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/26 - 5:30 PM EST",
-      "date": "2026-12-26T22:30Z",
-      "completed": false,
+      "away": "James Madison Dukes",
+      "home": "Pittsburgh Panthers",
+      "awayScore": 31,
+      "homeScore": 17,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-26T19:00Z",
+      "completed": true,
       "inProgress": false
     },
     {
-      "id": "401874422",
+      "id": "401874419",
       "sport": "CFB",
-      "away": "Minnesota Golden Gophers",
-      "home": "UCF Knights",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/26 - 7:30 PM EST",
-      "date": "2026-12-27T00:30Z",
-      "completed": false,
+      "away": "Illinois Fighting Illini",
+      "home": "North Carolina Tar Heels",
+      "awayScore": 35,
+      "homeScore": 14,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-26T20:30Z",
+      "completed": true,
       "inProgress": false
     },
     {
