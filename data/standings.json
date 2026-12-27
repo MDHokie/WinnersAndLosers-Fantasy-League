@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-27T00:46:04.022837+00:00",
+  "updated_at": "2026-12-27T07:12:48.212249+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 8,
@@ -119,11 +119,11 @@
     },
     "NFL|Minnesota Vikings": {
       "wins": 10,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     },
     "NFL|Washington Commanders": {
-      "wins": 6,
+      "wins": 7,
       "losses": 7,
       "ties": 1
     },
@@ -958,7 +958,7 @@
       "ties": 0
     },
     "CFB|UCF Knights": {
-      "wins": 6,
+      "wins": 7,
       "losses": 6,
       "ties": 0
     },
@@ -999,7 +999,7 @@
     },
     "CFB|Minnesota Golden Gophers": {
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "CFB|UAB Blazers": {
@@ -1158,7 +1158,7 @@
       "ties": 0
     },
     "CFB|Marshall Thundering Herd": {
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0
     },
@@ -1569,7 +1569,7 @@
     },
     "CFB|Central Michigan Chippewas": {
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "CFB|New Mexico Lobos": {
@@ -4856,84 +4856,6 @@
       "inProgress": false
     },
     {
-      "id": "401873145",
-      "sport": "NFL",
-      "away": "Cincinnati Bengals",
-      "home": "Indianapolis Colts",
-      "awayScore": 41,
-      "homeScore": 23,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-12-26T21:30Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
-      "id": "401873147",
-      "sport": "NFL",
-      "away": "Washington Commanders",
-      "home": "Minnesota Vikings",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/26 - 8:00 PM EST",
-      "date": "2026-12-27T01:00Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401873140",
-      "sport": "NFL",
-      "away": "Houston Texans",
-      "home": "Philadelphia Eagles",
-      "awayScore": 17,
-      "homeScore": 13,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-12-25T01:15Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
-      "id": "401873141",
-      "sport": "NFL",
-      "away": "Green Bay Packers",
-      "home": "Chicago Bears",
-      "awayScore": 19,
-      "homeScore": 21,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-12-25T18:00Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
-      "id": "401873142",
-      "sport": "NFL",
-      "away": "Buffalo Bills",
-      "home": "Denver Broncos",
-      "awayScore": 24,
-      "homeScore": 20,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-12-25T21:30Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
-      "id": "401873143",
-      "sport": "NFL",
-      "away": "Los Angeles Rams",
-      "home": "Seattle Seahawks",
-      "awayScore": 13,
-      "homeScore": 20,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-12-26T01:15Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
       "id": "401873146",
       "sport": "NFL",
       "away": "Tampa Bay Buccaneers",
@@ -5048,6 +4970,84 @@
       "statusText": "12/27 - 8:20 PM EST",
       "date": "2026-12-28T01:20Z",
       "completed": false,
+      "inProgress": false
+    },
+    {
+      "id": "401873140",
+      "sport": "NFL",
+      "away": "Houston Texans",
+      "home": "Philadelphia Eagles",
+      "awayScore": 17,
+      "homeScore": 13,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-25T01:15Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873141",
+      "sport": "NFL",
+      "away": "Green Bay Packers",
+      "home": "Chicago Bears",
+      "awayScore": 19,
+      "homeScore": 21,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-25T18:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873142",
+      "sport": "NFL",
+      "away": "Buffalo Bills",
+      "home": "Denver Broncos",
+      "awayScore": 24,
+      "homeScore": 20,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-25T21:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873143",
+      "sport": "NFL",
+      "away": "Los Angeles Rams",
+      "home": "Seattle Seahawks",
+      "awayScore": 13,
+      "homeScore": 20,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-26T01:15Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873145",
+      "sport": "NFL",
+      "away": "Cincinnati Bengals",
+      "home": "Indianapolis Colts",
+      "awayScore": 41,
+      "homeScore": 23,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-26T21:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873147",
+      "sport": "NFL",
+      "away": "Washington Commanders",
+      "home": "Minnesota Vikings",
+      "awayScore": 17,
+      "homeScore": 10,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-27T01:00Z",
+      "completed": true,
       "inProgress": false
     },
     {
@@ -27151,32 +27151,6 @@
       "inProgress": false
     },
     {
-      "id": "401874420",
-      "sport": "CFB",
-      "away": "Marshall Thundering Herd",
-      "home": "Central Michigan Chippewas",
-      "awayScore": 21,
-      "homeScore": 24,
-      "state": "in",
-      "statusText": "8:50 - 3rd",
-      "date": "2026-12-26T22:30Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401874422",
-      "sport": "CFB",
-      "away": "Minnesota Golden Gophers",
-      "home": "UCF Knights",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "in",
-      "statusText": "10:41 - 1st",
-      "date": "2026-12-27T00:30Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
       "id": "401874417",
       "sport": "CFB",
       "away": "Virginia Cavaliers",
@@ -27212,6 +27186,32 @@
       "state": "post",
       "statusText": "Final",
       "date": "2026-12-26T20:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401874420",
+      "sport": "CFB",
+      "away": "Marshall Thundering Herd",
+      "home": "Central Michigan Chippewas",
+      "awayScore": 41,
+      "homeScore": 24,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-26T22:30Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401874422",
+      "sport": "CFB",
+      "away": "Minnesota Golden Gophers",
+      "home": "UCF Knights",
+      "awayScore": 3,
+      "homeScore": 24,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-27T00:30Z",
       "completed": true,
       "inProgress": false
     },
