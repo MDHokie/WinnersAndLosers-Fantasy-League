@@ -1,10 +1,10 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-27T19:45:49.939063+00:00",
+  "updated_at": "2026-12-27T23:51:40.811768+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 8,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "NFL|Seattle Seahawks": {
@@ -23,7 +23,7 @@
       "ties": 0
     },
     "NFL|Tampa Bay Buccaneers": {
-      "wins": 5,
+      "wins": 6,
       "losses": 9,
       "ties": 0
     },
@@ -33,7 +33,7 @@
       "ties": 0
     },
     "NFL|New Orleans Saints": {
-      "wins": 4,
+      "wins": 5,
       "losses": 10,
       "ties": 0
     },
@@ -43,7 +43,7 @@
       "ties": 0
     },
     "NFL|New York Jets": {
-      "wins": 5,
+      "wins": 6,
       "losses": 9,
       "ties": 0
     },
@@ -53,7 +53,7 @@
       "ties": 0
     },
     "NFL|Baltimore Ravens": {
-      "wins": 4,
+      "wins": 5,
       "losses": 9,
       "ties": 1
     },
@@ -64,12 +64,12 @@
     },
     "NFL|Atlanta Falcons": {
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0
     },
     "NFL|Pittsburgh Steelers": {
       "wins": 8,
-      "losses": 5,
+      "losses": 6,
       "ties": 1
     },
     "NFL|Chicago Bears": {
@@ -78,13 +78,13 @@
       "ties": 0
     },
     "NFL|Carolina Panthers": {
-      "wins": 8,
+      "wins": 9,
       "losses": 6,
       "ties": 0
     },
     "NFL|Cleveland Browns": {
       "wins": 8,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "NFL|Jacksonville Jaguars": {
@@ -104,7 +104,7 @@
     },
     "NFL|Miami Dolphins": {
       "wins": 1,
-      "losses": 13,
+      "losses": 14,
       "ties": 0
     },
     "NFL|Las Vegas Raiders": {
@@ -134,11 +134,11 @@
     },
     "NFL|Arizona Cardinals": {
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0
     },
     "NFL|Los Angeles Chargers": {
-      "wins": 2,
+      "wins": 3,
       "losses": 12,
       "ties": 0
     },
@@ -4856,30 +4856,56 @@
       "inProgress": false
     },
     {
+      "id": "401873152",
+      "sport": "NFL",
+      "away": "Tennessee Titans",
+      "home": "Las Vegas Raiders",
+      "awayScore": 10,
+      "homeScore": 16,
+      "state": "in",
+      "statusText": "2:56 - 4th",
+      "date": "2026-12-27T21:05Z",
+      "completed": false,
+      "inProgress": true
+    },
+    {
+      "id": "401873153",
+      "sport": "NFL",
+      "away": "San Francisco 49ers",
+      "home": "Kansas City Chiefs",
+      "awayScore": 9,
+      "homeScore": 20,
+      "state": "in",
+      "statusText": "4:07 - 4th",
+      "date": "2026-12-27T21:25Z",
+      "completed": false,
+      "inProgress": true
+    },
+    {
       "id": "401873146",
       "sport": "NFL",
       "away": "Tampa Bay Buccaneers",
       "home": "Atlanta Falcons",
-      "awayScore": 20,
-      "homeScore": 6,
-      "state": "in",
-      "statusText": "14:04 - 3rd",
+      "awayScore": 26,
+      "homeScore": 9,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-27T18:00Z",
-      "completed": false,
-      "inProgress": true
+      "completed": true,
+      "inProgress": false
     },
     {
       "id": "401873150",
       "sport": "NFL",
       "away": "Los Angeles Chargers",
       "home": "Miami Dolphins",
-      "awayScore": 12,
-      "homeScore": 7,
-      "state": "in",
-      "statusText": "13:38 - 3rd",
+      "awayScore": 22,
+      "homeScore": 20,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-27T18:00Z",
-      "completed": false,
-      "inProgress": true
+      "completed": true,
+      "inProgress": false
     },
     {
       "id": "401873148",
@@ -4887,12 +4913,12 @@
       "away": "Arizona Cardinals",
       "home": "New Orleans Saints",
       "awayScore": 16,
-      "homeScore": 21,
-      "state": "in",
-      "statusText": "Halftime",
+      "homeScore": 41,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-27T18:00Z",
-      "completed": false,
-      "inProgress": true
+      "completed": true,
+      "inProgress": false
     },
     {
       "id": "401873151",
@@ -4900,63 +4926,37 @@
       "away": "New England Patriots",
       "home": "New York Jets",
       "awayScore": 0,
-      "homeScore": 17,
-      "state": "in",
-      "statusText": "15:00 - 3rd",
+      "homeScore": 34,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-27T18:00Z",
-      "completed": false,
-      "inProgress": true
+      "completed": true,
+      "inProgress": false
     },
     {
       "id": "401873144",
       "sport": "NFL",
       "away": "Carolina Panthers",
       "home": "Pittsburgh Steelers",
-      "awayScore": 7,
-      "homeScore": 0,
-      "state": "in",
-      "statusText": "13:41 - 3rd",
+      "awayScore": 16,
+      "homeScore": 6,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-27T18:00Z",
-      "completed": false,
-      "inProgress": true
+      "completed": true,
+      "inProgress": false
     },
     {
       "id": "401873149",
       "sport": "NFL",
       "away": "Cleveland Browns",
       "home": "Baltimore Ravens",
-      "awayScore": 6,
-      "homeScore": 13,
-      "state": "in",
-      "statusText": "13:07 - 3rd",
+      "awayScore": 20,
+      "homeScore": 23,
+      "state": "post",
+      "statusText": "Final/OT",
       "date": "2026-12-27T18:00Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401873152",
-      "sport": "NFL",
-      "away": "Tennessee Titans",
-      "home": "Las Vegas Raiders",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/27 - 4:05 PM EST",
-      "date": "2026-12-27T21:05Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
-      "id": "401873153",
-      "sport": "NFL",
-      "away": "San Francisco 49ers",
-      "home": "Kansas City Chiefs",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/27 - 4:25 PM EST",
-      "date": "2026-12-27T21:25Z",
-      "completed": false,
+      "completed": true,
       "inProgress": false
     },
     {
