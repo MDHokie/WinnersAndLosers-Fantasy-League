@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-27T23:51:40.811768+00:00",
+  "updated_at": "2026-12-28T06:28:39.027559+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 8,
@@ -14,7 +14,7 @@
     },
     "NFL|San Francisco 49ers": {
       "wins": 13,
-      "losses": 1,
+      "losses": 2,
       "ties": 0
     },
     "NFL|Los Angeles Rams": {
@@ -49,7 +49,7 @@
     },
     "NFL|Tennessee Titans": {
       "wins": 3,
-      "losses": 11,
+      "losses": 12,
       "ties": 0
     },
     "NFL|Baltimore Ravens": {
@@ -88,7 +88,7 @@
       "ties": 0
     },
     "NFL|Jacksonville Jaguars": {
-      "wins": 10,
+      "wins": 11,
       "losses": 4,
       "ties": 0
     },
@@ -108,7 +108,7 @@
       "ties": 0
     },
     "NFL|Las Vegas Raiders": {
-      "wins": 5,
+      "wins": 6,
       "losses": 9,
       "ties": 0
     },
@@ -144,7 +144,7 @@
     },
     "NFL|Dallas Cowboys": {
       "wins": 5,
-      "losses": 9,
+      "losses": 10,
       "ties": 0
     },
     "NFL|New York Giants": {
@@ -158,7 +158,7 @@
       "ties": 0
     },
     "NFL|Kansas City Chiefs": {
-      "wins": 9,
+      "wins": 10,
       "losses": 5,
       "ties": 0
     },
@@ -4856,119 +4856,15 @@
       "inProgress": false
     },
     {
-      "id": "401873152",
+      "id": "401873155",
       "sport": "NFL",
-      "away": "Tennessee Titans",
-      "home": "Las Vegas Raiders",
-      "awayScore": 10,
-      "homeScore": 16,
-      "state": "in",
-      "statusText": "2:56 - 4th",
-      "date": "2026-12-27T21:05Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401873153",
-      "sport": "NFL",
-      "away": "San Francisco 49ers",
-      "home": "Kansas City Chiefs",
-      "awayScore": 9,
-      "homeScore": 20,
-      "state": "in",
-      "statusText": "4:07 - 4th",
-      "date": "2026-12-27T21:25Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
-      "id": "401873146",
-      "sport": "NFL",
-      "away": "Tampa Bay Buccaneers",
-      "home": "Atlanta Falcons",
-      "awayScore": 26,
-      "homeScore": 9,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-12-27T18:00Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
-      "id": "401873150",
-      "sport": "NFL",
-      "away": "Los Angeles Chargers",
-      "home": "Miami Dolphins",
-      "awayScore": 22,
-      "homeScore": 20,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-12-27T18:00Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
-      "id": "401873148",
-      "sport": "NFL",
-      "away": "Arizona Cardinals",
-      "home": "New Orleans Saints",
-      "awayScore": 16,
-      "homeScore": 41,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-12-27T18:00Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
-      "id": "401873151",
-      "sport": "NFL",
-      "away": "New England Patriots",
-      "home": "New York Jets",
-      "awayScore": 0,
-      "homeScore": 34,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-12-27T18:00Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
-      "id": "401873144",
-      "sport": "NFL",
-      "away": "Carolina Panthers",
-      "home": "Pittsburgh Steelers",
-      "awayScore": 16,
-      "homeScore": 6,
-      "state": "post",
-      "statusText": "Final",
-      "date": "2026-12-27T18:00Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
-      "id": "401873149",
-      "sport": "NFL",
-      "away": "Cleveland Browns",
-      "home": "Baltimore Ravens",
-      "awayScore": 20,
-      "homeScore": 23,
-      "state": "post",
-      "statusText": "Final/OT",
-      "date": "2026-12-27T18:00Z",
-      "completed": true,
-      "inProgress": false
-    },
-    {
-      "id": "401873154",
-      "sport": "NFL",
-      "away": "Jacksonville Jaguars",
-      "home": "Dallas Cowboys",
+      "away": "New York Giants",
+      "home": "Detroit Lions",
       "awayScore": 0,
       "homeScore": 0,
       "state": "pre",
-      "statusText": "12/27 - 8:20 PM EST",
-      "date": "2026-12-28T01:20Z",
+      "statusText": "12/28 - 8:15 PM EST",
+      "date": "2026-12-29T01:15Z",
       "completed": false,
       "inProgress": false
     },
@@ -5051,16 +4947,120 @@
       "inProgress": false
     },
     {
-      "id": "401873155",
+      "id": "401873146",
       "sport": "NFL",
-      "away": "New York Giants",
-      "home": "Detroit Lions",
+      "away": "Tampa Bay Buccaneers",
+      "home": "Atlanta Falcons",
+      "awayScore": 26,
+      "homeScore": 9,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-27T18:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873150",
+      "sport": "NFL",
+      "away": "Los Angeles Chargers",
+      "home": "Miami Dolphins",
+      "awayScore": 22,
+      "homeScore": 20,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-27T18:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873148",
+      "sport": "NFL",
+      "away": "Arizona Cardinals",
+      "home": "New Orleans Saints",
+      "awayScore": 16,
+      "homeScore": 41,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-27T18:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873151",
+      "sport": "NFL",
+      "away": "New England Patriots",
+      "home": "New York Jets",
       "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/28 - 8:15 PM EST",
-      "date": "2026-12-29T01:15Z",
-      "completed": false,
+      "homeScore": 34,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-27T18:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873144",
+      "sport": "NFL",
+      "away": "Carolina Panthers",
+      "home": "Pittsburgh Steelers",
+      "awayScore": 16,
+      "homeScore": 6,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-27T18:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873149",
+      "sport": "NFL",
+      "away": "Cleveland Browns",
+      "home": "Baltimore Ravens",
+      "awayScore": 20,
+      "homeScore": 23,
+      "state": "post",
+      "statusText": "Final/OT",
+      "date": "2026-12-27T18:00Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873152",
+      "sport": "NFL",
+      "away": "Tennessee Titans",
+      "home": "Las Vegas Raiders",
+      "awayScore": 10,
+      "homeScore": 16,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-27T21:05Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873153",
+      "sport": "NFL",
+      "away": "San Francisco 49ers",
+      "home": "Kansas City Chiefs",
+      "awayScore": 9,
+      "homeScore": 20,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-27T21:25Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873154",
+      "sport": "NFL",
+      "away": "Jacksonville Jaguars",
+      "home": "Dallas Cowboys",
+      "awayScore": 30,
+      "homeScore": 24,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-28T01:20Z",
+      "completed": true,
       "inProgress": false
     },
     {
