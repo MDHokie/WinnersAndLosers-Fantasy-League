@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-28T17:47:26.061465+00:00",
+  "updated_at": "2026-12-29T01:53:13.216649+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 8,
@@ -1233,7 +1233,7 @@
       "ties": 0
     },
     "CFB|Army Black Knights": {
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0
     },
@@ -1339,7 +1339,7 @@
     },
     "CFB|Duke Blue Devils": {
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "CFB|Charlotte 49ers": {
@@ -1499,7 +1499,7 @@
     },
     "CFB|Virginia Tech Hokies": {
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     "CFB|Edward Waters Tigers": {
@@ -1553,7 +1553,7 @@
       "ties": 0
     },
     "CFB|Arizona Wildcats": {
-      "wins": 9,
+      "wins": 10,
       "losses": 3,
       "ties": 0
     },
@@ -4862,11 +4862,11 @@
       "home": "Detroit Lions",
       "awayScore": 0,
       "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/28 - 8:15 PM EST",
+      "state": "in",
+      "statusText": "14:46 - 2nd",
       "date": "2026-12-29T01:15Z",
       "completed": false,
-      "inProgress": false
+      "inProgress": true
     },
     {
       "id": "401873140",
@@ -27216,29 +27216,29 @@
       "inProgress": false
     },
     {
-      "id": "401874423",
-      "sport": "CFB",
-      "away": "Army Black Knights",
-      "home": "Virginia Tech Hokies",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/28 - 2:00 PM EST",
-      "date": "2026-12-28T19:00Z",
-      "completed": false,
-      "inProgress": false
-    },
-    {
       "id": "401915453",
       "sport": "CFB",
       "away": "Duke Blue Devils",
       "home": "Arizona Wildcats",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/28 - 5:00 PM EST",
+      "awayScore": 14,
+      "homeScore": 24,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-28T22:00Z",
-      "completed": false,
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401874423",
+      "sport": "CFB",
+      "away": "Army Black Knights",
+      "home": "Virginia Tech Hokies",
+      "awayScore": 34,
+      "homeScore": 18,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-28T19:00Z",
+      "completed": true,
       "inProgress": false
     },
     {
