@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-29T01:53:13.216649+00:00",
+  "updated_at": "2026-12-29T09:33:06.577417+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 8,
@@ -38,7 +38,7 @@
       "ties": 0
     },
     "NFL|Detroit Lions": {
-      "wins": 11,
+      "wins": 12,
       "losses": 3,
       "ties": 0
     },
@@ -149,7 +149,7 @@
     },
     "NFL|New York Giants": {
       "wins": 8,
-      "losses": 5,
+      "losses": 6,
       "ties": 1
     },
     "NFL|Denver Broncos": {
@@ -4856,19 +4856,6 @@
       "inProgress": false
     },
     {
-      "id": "401873155",
-      "sport": "NFL",
-      "away": "New York Giants",
-      "home": "Detroit Lions",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "in",
-      "statusText": "14:46 - 2nd",
-      "date": "2026-12-29T01:15Z",
-      "completed": false,
-      "inProgress": true
-    },
-    {
       "id": "401873140",
       "sport": "NFL",
       "away": "Houston Texans",
@@ -5060,6 +5047,19 @@
       "state": "post",
       "statusText": "Final",
       "date": "2026-12-28T01:20Z",
+      "completed": true,
+      "inProgress": false
+    },
+    {
+      "id": "401873155",
+      "sport": "NFL",
+      "away": "New York Giants",
+      "home": "Detroit Lions",
+      "awayScore": 10,
+      "homeScore": 17,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-29T01:15Z",
       "completed": true,
       "inProgress": false
     },
