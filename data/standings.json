@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-30T21:22:51.991595+00:00",
+  "updated_at": "2026-12-31T02:41:23.698534+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 8,
@@ -1163,7 +1163,7 @@
       "ties": 0
     },
     "CFB|Penn State Nittany Lions": {
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0
     },
@@ -1284,7 +1284,7 @@
     },
     "CFB|Kentucky Wildcats": {
       "wins": 8,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     },
     "CFB|Iowa State Cyclones": {
@@ -27281,15 +27281,15 @@
       "inProgress": false
     },
     {
-      "id": "401874428",
+      "id": "401874299",
       "sport": "CFB",
-      "away": "Penn State Nittany Lions",
-      "home": "Kentucky Wildcats",
-      "awayScore": 14,
-      "homeScore": 17,
+      "away": "Miami Hurricanes",
+      "home": "Utah Utes",
+      "awayScore": 10,
+      "homeScore": 7,
       "state": "in",
-      "statusText": "3:00 - 2nd",
-      "date": "2026-12-30T20:00Z",
+      "statusText": "11:48 - 3rd",
+      "date": "2026-12-31T00:30Z",
       "completed": false,
       "inProgress": true
     },
@@ -27307,16 +27307,16 @@
       "inProgress": false
     },
     {
-      "id": "401874299",
+      "id": "401874428",
       "sport": "CFB",
-      "away": "Miami Hurricanes",
-      "home": "Utah Utes",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/30 - 7:30 PM EST",
-      "date": "2026-12-31T00:30Z",
-      "completed": false,
+      "away": "Penn State Nittany Lions",
+      "home": "Kentucky Wildcats",
+      "awayScore": 27,
+      "homeScore": 20,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-30T20:00Z",
+      "completed": true,
       "inProgress": false
     },
     {
