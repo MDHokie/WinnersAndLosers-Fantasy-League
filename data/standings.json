@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-31T10:53:11.103222+00:00",
+  "updated_at": "2026-12-31T18:44:10.741004+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 8,
@@ -27324,13 +27324,13 @@
       "sport": "CFB",
       "away": "Florida Gators",
       "home": "Nebraska Cornhuskers",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/31 - 12:00 PM EST",
+      "awayScore": 7,
+      "homeScore": 8,
+      "state": "in",
+      "statusText": "Halftime",
       "date": "2026-12-31T17:00Z",
       "completed": false,
-      "inProgress": false
+      "inProgress": true
     },
     {
       "id": "401874396",
