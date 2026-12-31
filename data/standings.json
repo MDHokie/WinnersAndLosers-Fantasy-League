@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-31T02:41:23.698534+00:00",
+  "updated_at": "2026-12-31T10:53:11.103222+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 8,
@@ -928,7 +928,7 @@
       "ties": 0
     },
     "CFB|Utah Utes": {
-      "wins": 13,
+      "wins": 14,
       "losses": 0,
       "ties": 0
     },
@@ -1014,7 +1014,7 @@
     },
     "CFB|Miami Hurricanes": {
       "wins": 12,
-      "losses": 2,
+      "losses": 3,
       "ties": 0
     },
     "CFB|UTEP Miners": {
@@ -27285,13 +27285,13 @@
       "sport": "CFB",
       "away": "Miami Hurricanes",
       "home": "Utah Utes",
-      "awayScore": 10,
-      "homeScore": 7,
-      "state": "in",
-      "statusText": "11:48 - 3rd",
+      "awayScore": 18,
+      "homeScore": 35,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-31T00:30Z",
-      "completed": false,
-      "inProgress": true
+      "completed": true,
+      "inProgress": false
     },
     {
       "id": "401874427",
@@ -27492,7 +27492,7 @@
       "id": "401874301",
       "sport": "CFB",
       "away": "TBD",
-      "home": "TBD",
+      "home": "Utah Utes",
       "awayScore": 0,
       "homeScore": 0,
       "state": "pre",
