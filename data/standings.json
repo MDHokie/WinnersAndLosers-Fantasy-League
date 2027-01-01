@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-12-31T18:44:10.741004+00:00",
+  "updated_at": "2027-01-01T00:33:39.123511+00:00",
   "team_records": {
     "NFL|New England Patriots": {
       "wins": 8,
@@ -454,7 +454,7 @@
     },
     "CFB|USC Trojans": {
       "wins": 9,
-      "losses": 3,
+      "losses": 4,
       "ties": 0
     },
     "CFB|North Carolina Tar Heels": {
@@ -1218,7 +1218,7 @@
       "ties": 0
     },
     "CFB|Nebraska Cornhuskers": {
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0
     },
@@ -1519,7 +1519,7 @@
     },
     "CFB|Florida Gators": {
       "wins": 8,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     },
     "CFB|Middle Tennessee Blue Raiders": {
@@ -1583,7 +1583,7 @@
       "ties": 0
     },
     "CFB|UCLA Bruins": {
-      "wins": 10,
+      "wins": 11,
       "losses": 3,
       "ties": 0
     },
@@ -1618,7 +1618,7 @@
       "ties": 0
     },
     "CFB|Ole Miss Rebels": {
-      "wins": 8,
+      "wins": 9,
       "losses": 4,
       "ties": 0
     },
@@ -1634,7 +1634,7 @@
     },
     "CFB|SMU Mustangs": {
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     "CFB|Thomas More Saints": {
@@ -27320,17 +27320,17 @@
       "inProgress": false
     },
     {
-      "id": "401874429",
+      "id": "401874430",
       "sport": "CFB",
-      "away": "Florida Gators",
-      "home": "Nebraska Cornhuskers",
-      "awayScore": 7,
-      "homeScore": 8,
-      "state": "in",
-      "statusText": "Halftime",
-      "date": "2026-12-31T17:00Z",
-      "completed": false,
-      "inProgress": true
+      "away": "USC Trojans",
+      "home": "Ole Miss Rebels",
+      "awayScore": 24,
+      "homeScore": 35,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-31T20:45Z",
+      "completed": true,
+      "inProgress": false
     },
     {
       "id": "401874396",
@@ -27338,24 +27338,24 @@
       "away": "SMU Mustangs",
       "home": "UCLA Bruins",
       "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/31 - 2:00 PM EST",
+      "homeScore": 30,
+      "state": "post",
+      "statusText": "Final",
       "date": "2026-12-31T19:00Z",
-      "completed": false,
+      "completed": true,
       "inProgress": false
     },
     {
-      "id": "401874430",
+      "id": "401874429",
       "sport": "CFB",
-      "away": "USC Trojans",
-      "home": "Ole Miss Rebels",
-      "awayScore": 0,
-      "homeScore": 0,
-      "state": "pre",
-      "statusText": "12/31 - 3:45 PM EST",
-      "date": "2026-12-31T20:45Z",
-      "completed": false,
+      "away": "Florida Gators",
+      "home": "Nebraska Cornhuskers",
+      "awayScore": 18,
+      "homeScore": 22,
+      "state": "post",
+      "statusText": "Final",
+      "date": "2026-12-31T17:00Z",
+      "completed": true,
       "inProgress": false
     },
     {
